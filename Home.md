@@ -137,6 +137,4 @@ Este repositorio tiene como finalidad documentar todo el proceso de desarrollo d
                </div>
              </td>
              
-           </tr>
-        </tbody>
-    </table>
+
