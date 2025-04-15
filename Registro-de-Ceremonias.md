@@ -1,10 +1,7 @@
 # Scrum Planning - Cierre 21/04/2025 🗓️
 Requerimientos del Sprint 0:
-Se reorganizó el grupo y se definieron las mejoras a implementar en los proyectos Web y Móvil. Además, se creó el Product Backlog con las User Stories correspondientes y un nuevo repositorio destinado a la documentación general del proyecto.
 
-# Scrum Planning - Cierre 29/8/2024
-Requerimientos del sprint 0:
-Reorganización del grupo, definición de proyecto a iniciar en base al realizado en Web. Creación del Product Backlog con User Stories y Criterios de Aceptación.
+Se reorganizó el grupo y se definieron las mejoras a implementar en los proyectos Web y Móvil. Además, se creó el Product Backlog con las User Stories correspondientes y un nuevo repositorio destinado a la documentación general del proyecto.
 
 
 📝 Daily 11/04
