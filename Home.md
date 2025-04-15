@@ -1,4 +1,4 @@
-📚 Introducción al Proyecto - Libroteka
+## Introducción al Proyecto - Libroteka 📚
 Libroteka es una aplicación web y móvil diseñada para ofrecer a los usuarios una experiencia moderna, simple y personalizada a la hora de buscar, explorar y adquirir libros. El principal objetivo de este proyecto es fomentar y desarrollar las habilidades técnicas y colaborativas de los integrantes del equipo, enmarcado en una metodología ágil de trabajo como lo es Scrum.
 
 A través de Libroteka, los usuarios podrán realizar búsquedas avanzadas, aplicar filtros según sus preferencias y encontrar libros que se ajusten a sus intereses. Además, como mejora incorporada, la versión web incluye un carrito de compras que permite a los usuarios adquirir libros directamente desde la plataforma.
