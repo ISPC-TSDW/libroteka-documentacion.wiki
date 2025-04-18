@@ -12,8 +12,9 @@ Requerimientos del Sprint 0: Se reorganizó el grupo y se definieron las mejoras
 * Se creó un nuevo repositorio destinado a la documentación del proyecto Web y Móvil.
 * Se discutieron las posibles Historias de Usuario a definir como issues en el repositorio.
 
-
-
+## Daily 17/04 📝
+* Se crean las distintas páginas en la wiki y se carga la respectiva información.
+* Comienzo del Formulario IEEE830.
 
 
 
