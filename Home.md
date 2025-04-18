@@ -6,6 +6,20 @@ A través de Libroteka, los usuarios podrán realizar búsquedas avanzadas, apli
 Este repositorio tiene como finalidad documentar todo el proceso de desarrollo del proyecto, incluyendo requisitos funcionales, estructura del sistema, decisiones técnicas y prácticas de trabajo en equipo. El enfoque está centrado en identificar y satisfacer las necesidades actuales de los usuarios, priorizando funcionalidades clave para asegurar que el producto final sea útil, accesible y escalable.
 
 
+## Infraestructura 🏭
+
+Exisiten dos ambientes:
+- Produccion
+
+En este ambiente se reflejan todos los cambios de la rama Main de Github a través de un webhook. Se realiza un build de la aplicación Backend, se realizan los checks necesarios y se usa la instancia de MySQL necesaria para que la aplicacion corra. "Koyeb" es usado para desplegar la instancia del Backend, mientras que "Railway" se usa para el despliegue de la isnitancia MySQL.
+
+### IMPORTANTE
+Al ser capas gratuitos de dichos servicio (Koyeb y Railway), estas instancias se configuraron para que cuando exista inactividad se SUSPENDEN. Es por ello que si no hay usuarios usando la app, la proxima interaccion (Login, Registro, etc) puede fallar. Basta de intentar nuevamente despues de unos segundos para solucionarlo.
+- Desarrollo
+
+En este ambiente se trabaja de manera completamente local. El backend corre en modo desarrollo, no se buildea el backend. La base de datos es local también, y no infiere o initeractua con la DB en producción.
+
+
 ## Desarrolladores <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> 
 
 <table align="center" style="border-collapse: collapse; width: 100%; max-width: 1200px;">
@@ -154,5 +168,6 @@ Este repositorio tiene como finalidad documentar todo el proceso de desarrollo d
                         </a>
                     </div>
                 </td>
-             
 
+
+             
