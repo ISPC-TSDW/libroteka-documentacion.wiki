@@ -1,12 +1,10 @@
-# US01 - Integración con Mercado Pago u otro medio de pago electrónico (Sandbox)
-**Como** usuario registrado **quiero** realizar pagos mediante Mercado Pago u otro medio de pago electrónico, en entorno sandbox. **Para** simular y verificar el proceso de compra de libros. 
+# US01 -  Vista de Administrador para CRUD de Libros
+**Como** administrador **quiero** poder cargar, editar y eliminar los libros disponibles **para** mantener actualizado el catálogo. 
 
 ## Criterios de aceptación:
-* El sistema debe integrarse con la API de Mercado Pago utilizando credenciales de prueba (sandbox).
-* El botón de pago debe redirigir correctamente al flujo de pago de Mercado Pago.
-* Al finalizar el pago, debe mostrarse un mensaje indicando si la transacción fue aprobada, pendiente o rechazada.
+* El administrador puede loguearse como tal en otra ruta de la web.
+* El administrador puede visualizar la lista de libros cargados, y editarlos y/o eliminarlos.
 
-La información de la transacción debe ser registrada para fines de prueba (por ejemplo, ID de operación, estado del pago).
 Prioridad: ALTA
 
 # US02 - Redirección desde la app móvil a la web para comprar libros
