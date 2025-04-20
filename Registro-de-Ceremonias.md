@@ -16,6 +16,15 @@ Requerimientos del Sprint 0: Se reorganizó el grupo y se definieron las mejoras
 * Se crean las distintas páginas en la wiki y se carga la respectiva información.
 * Comienzo del Formulario IEEE830.
 
+## Daily 19/04 📝
+* Rediseño y actualización de la pagina web.
+* Modificación del Formulario IEEE830.
+
+## Daily 20/04 📝
+* Instalación de Docker para Back.
+* Agregación de Información en el Formulario IEEE830.
+
+
 
 
 # SPRINT 1
