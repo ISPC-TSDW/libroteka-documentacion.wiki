@@ -1,5 +1,5 @@
 # US01 - Integración con Mercado Pago u otro medio de pago electrónico (Sandbox)
-Como usuario registrado quiero realizar pagos mediante Mercado Pago u otro medio de pago electrónico, en entorno sandbox. Para simular y verificar el proceso de compra de libros. 
+**Como** usuario registrado **quiero** realizar pagos mediante Mercado Pago u otro medio de pago electrónico, en entorno sandbox. **Para** simular y verificar el proceso de compra de libros. 
 
 ## Criterios de aceptación:
 * El sistema debe integrarse con la API de Mercado Pago utilizando credenciales de prueba (sandbox).
@@ -10,7 +10,7 @@ La información de la transacción debe ser registrada para fines de prueba (por
 Prioridad: ALTA
 
 # US02 - Redirección desde la app móvil a la web para comprar libros
-Como usuario de la aplicación móvil  quiero acceder a un botón o enlace que me dirija o redireccione a la plataforma web,  para poder completar la compra del o de los libros seleccionados desde el carrito de compras.
+**Como** usuario de la aplicación móvil **quiero** acceder a un botón o enlace que me dirija o redireccione a la plataforma web, **para** poder completar la compra del o de los libros seleccionados desde el carrito de compras.
 
 ## Criterios de aceptación:
 * El botón debe estar visible en la vista de detalle del libro.
@@ -20,7 +20,7 @@ El botón debe mostrar un texto claro, como "Comprar en la web", y tener un dise
 Prioridad: ALTA
 
 # US03 - Test funcional automatizado con Selenium para la versión web
-Como miembro del equipo de QA, quiero ejecutar casos de prueba automatizados con Selenium en la versión web. Para validar el correcto funcionamiento de funcionalidades críticas como login, búsqueda y compras
+**Como** miembro del equipo de QA, **quiero** ejecutar casos de prueba automatizados con Selenium en la versión web. **Para** validar el correcto funcionamiento de funcionalidades críticas como login, búsqueda y compras
 
 ## Criterios de aceptación:
 * Los test deben automatizar escenarios clave como login, búsqueda de libros y proceso de compra.
@@ -33,7 +33,7 @@ El entorno de pruebas debe utilizar datos simulados sin afectar la base de datos
 Prioridad: ALTA
 
 # US04 - Test funcional automatizado con Appium para la aplicación móvil
-Como miembro del equipo de QA, quiero implementar pruebas funcionales con Appium en la app móvil, para asegurarse de que las pantallas y funcionalidades principales se comporten correctamente en dispositivos Android
+**Como** miembro del equipo de QA, **quiero** implementar pruebas funcionales con Appium en la app móvil, **para** asegurarse de que las pantallas y funcionalidades principales se comporten correctamente en dispositivos Android
 
 ## Criterios de aceptación:
 * Las pruebas deben validar flujos como el login, navegación entre pantallas y redirección a la web.
@@ -46,7 +46,7 @@ Se debe verificar que no haya errores de carga o de interacción en la interfaz.
 Prioridad: ALTA
 
 # US05 - Mostrar y ocultar la contraseña en el formulario de login
-Como usuario de la aplicación quiero poder mostrar u ocultar la contraseña que estoy escribiendo en el campo de login, para evitar errores al ingresar la contraseña y asegurarse de que es la correcta.
+**Como** usuario de la aplicación **quiero** poder mostrar u ocultar la contraseña que estoy escribiendo en el campo de login, **para** evitar errores al ingresar la contraseña y asegurarse de que es la correcta.
 
 ## Criterios de aceptación:
 * El campo de contraseña debe incluir un icono o botón para alternar entre mostrar y ocultar la contraseña.
