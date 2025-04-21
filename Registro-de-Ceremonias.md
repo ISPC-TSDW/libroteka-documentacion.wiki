@@ -23,7 +23,7 @@ Requerimientos del Sprint 0: Se reorganizó el grupo y se definieron las mejoras
 ## Daily 20/04 📝
 * Instalación de Docker para Back.
 * Agregación de Información en el Formulario IEEE830.
-
+* Se cargaron las tareas en el tablero del proyecto.
 
 
 
