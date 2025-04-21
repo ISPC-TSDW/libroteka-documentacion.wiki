@@ -25,7 +25,7 @@ Prioridad: ALTA
 Prioridad: ALTA
 
 # US04 - Redirección desde la app móvil a la web para comprar libros
-**Como** usuario de la aplicación móvil **quiero** acceder a un botón o enlace que me dirija o redireccione a la plataforma web, **para** poder completar la compra del o de los libros seleccionados desde el carrito de compras.
+**Como** usuario de la aplicación móvil **quiero** acceder a un botón o enlace que me dirija o redireccione a la plataforma web, **para** poder efectuar una compra.
 
 ## Criterios de aceptación:
 * El botón debe estar visible en la vista de detalle del libro.
@@ -37,24 +37,23 @@ Prioridad: ALTA
 # US05 - Test funcional automatizado con Selenium para la versión web
 **Como** miembro del equipo de QA, **quiero** ejecutar casos de prueba automatizados con Selenium en la versión web. **Para** validar el correcto funcionamiento de funcionalidades críticas como login, búsqueda y compras
 
-## Criterios de aceptación:
-* Los test deben automatizar escenarios clave como login, búsqueda de libros y proceso de compra.
-* Las pruebas deben ejecutarse en distintos navegadores (Chrome, Firefox).
-* Deben generar un reporte con los resultados de cada caso de prueba (pasó/falló).
-* Las pruebas deben poder ejecutarse con un solo comando o script.
-* El entorno de pruebas debe utilizar datos simulados sin afectar la base de datos real.
+## Escenarios:
+* El registro debe contener un mail válido.
+* El registro solo debe permitir una contraseña que cumpla estas características: 12 caracteres, 1 mayúscula,1 minúscula, 1 carácter especial y 1 numero.
+* Solo iniciar sesión si Email o Contraseña son correctos.
+* Búsqueda de libro existente.
+* Navegar entre pantallas
+
 
 Prioridad: MEDIA
 
 # US06 - Test funcional automatizado con Appium para la aplicación móvil
 **Como** miembro del equipo de QA, **quiero** implementar pruebas funcionales con Appium en la app móvil, **para** asegurarse de que las pantallas y funcionalidades principales se comporten correctamente en dispositivos Android
 
-## Criterios de aceptación:
+## Escenarios:
 * Las pruebas deben validar flujos como el login, navegación entre pantallas y redirección a la web.
-* Las pruebas deben ejecutarse en emuladores y/o dispositivos reales con Android.
-* Deben generarse logs detallados por cada test ejecutado.
-* Las pruebas deben validar el correcto funcionamiento del botón "Comprar en la web".
-* Se debe verificar que no haya errores de carga o de interacción en la interfaz.
+* Validar el correcto funcionamiento del botón "Comprar en la web".
+
 
 Prioridad: MEDIA
 
