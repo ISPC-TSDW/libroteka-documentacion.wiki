@@ -57,14 +57,3 @@ Prioridad: MEDIA
 
 Prioridad: MEDIA
 
-# US07 - Mostrar y ocultar la contraseña en el formulario de login
-**Como** usuario de la aplicación **quiero** poder mostrar u ocultar la contraseña que estoy escribiendo en el campo de login, **para** evitar errores al ingresar la contraseña y asegurarse de que es la correcta.
-
-## Criterios de aceptación:
-* El campo de contraseña debe incluir un icono o botón para alternar entre mostrar y ocultar la contraseña.
-* Por defecto, la contraseña debe estar oculta.
-* Al presionar el icono, la contraseña debe hacerse visible y luego volver a ocultarse si se vuelve a presionar.
-* La funcionalidad debe estar disponible tanto en la versión web como en la app móvil.
-* El cambio de visibilidad no debe afectar la seguridad ni alterar el valor ingresado.
-
-Prioridad: BAJA
