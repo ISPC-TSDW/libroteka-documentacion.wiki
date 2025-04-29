@@ -34,7 +34,18 @@ Requerimientos del Sprint 0: Se reorganizó el grupo y se definieron las mejoras
 # SPRINT 1
 
 ## Scrum Planning - Inicio 23/04/2025 - Cierre 12/05/2025 🗓️
-Requerimientos del Sprint 1: 
+Requerimientos del Sprint 1: Durante este sprint nos enfocamos en el desarrollo de la aplicación web SPA de Libroteka, atendiendo a las consignas planteadas en el módulo de Programador Web, y priorizando la implementación de mejoras clave tanto en frontend como en backend. Se trabajó sobre las siguientes funcionalidades y requerimientos:
+
+## 🌐 Frontend
+* Construcción de SPA (Single Page Application): Se produjo una aplicación web basada en la maqueta planteada en el módulo FullStack.
+* Sistema de Rutas: Se implementó navegación por rutas utilizando Angular Router, incluyendo rutas protegidas para usuarios autenticados.
+* Formularios Reactivos: Login y registro con validaciones personalizadas (inputs de tipo adecuado, mensajes de error, uso de min/max length).
+* Data Binding y Servicios: Se estableció la vinculación de datos entre los archivos .component.ts y .component.html. Además, se crearon servicios para el consumo de datos desde el backend, tanto para usuarios como productos y carrito.
+* Carrito de Compras: Se integró funcionalidad en el dashboard del usuario autenticado para agregar productos al carrito.
+
+## 🔧 Backend
+* Modelo de Datos Actualizado: Se actualizó el DER, modelo relacional y script de la base de datos.
+* Creación de API REST: Endpoints para login y registro de usuarios con autenticación mediante JWT, endpoints para la gestión del carrito de compras y para manipular productos: alta, baja, modificación, lectura y listado.
 
 ## Review
 
