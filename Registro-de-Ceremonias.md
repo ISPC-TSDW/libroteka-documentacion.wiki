@@ -47,6 +47,17 @@ Requerimientos del Sprint 1: Durante este sprint nos enfocamos en el desarrollo 
 * Modelo de Datos Actualizado: Se actualizó el DER, modelo relacional y script de la base de datos.
 * Creación de API REST: Endpoints para login y registro de usuarios con autenticación mediante JWT, endpoints para la gestión del carrito de compras y para manipular productos: alta, baja, modificación, lectura y listado.
 
+## Daily 25/4:
+* Se debatió sobre las mejoras o actualizaciones del website, nuevo formato mockup.
+* Se debatió sobre nuevas funcionalidades del website
+
+## Daily 27/4:
+* Se dialogo como realizar los testeos del website
+
+## Daily 30/4:
+* Se termino de instalar y configurar Docker en las CPU faltantes de los integrantes del equipo.
+
+
 ## Review
 
 
