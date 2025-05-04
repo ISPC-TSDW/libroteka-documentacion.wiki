@@ -52,11 +52,14 @@ Requerimientos del Sprint 1: Durante este sprint nos enfocamos en el desarrollo 
 * Se debatió sobre nuevas funcionalidades del website
 
 ## Daily 27/4:
-* Se dialogo como realizar los testeos del website
+* Se dialogó como realizar los testeos del website
 
 ## Daily 30/4:
-* Se termino de instalar y configurar Docker en las CPU faltantes de los integrantes del equipo.
+* Se terminó de instalar y configurar Docker en las CPU faltantes de los integrantes del equipo.
 
+## Daily 04/5:
+* Se habló de ir armando el APK android.
+* Actualizar la url de api en front.
 
 ## Review
 
