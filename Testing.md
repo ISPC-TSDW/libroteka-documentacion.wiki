@@ -7,7 +7,6 @@ Con el objetivo de garantizar una experiencia fluida y libre de errores para los
 
 📱 Appium: para automatizar pruebas en la aplicación móvil, incluyendo navegación entre pantallas, autenticación y redirección hacia la versión web.
 
-Cada test case incluye su ID, descripción, pasos a seguir, datos de entrada, resultados esperados y estado de validación.
 
 
 ## ✅ Test Case: Login Exitoso
