@@ -24,11 +24,11 @@ Con el objetivo de garantizar una experiencia fluida y libre de errores para los
 | **Automatizado**   | Sí (Selenium)                                                               |
 | **Notas**          | -                                                                           |
 
----
 
 ### 🖼️ Evidencias
 
 
+---
 
 
 ## ✅ Test Case: Registro de Usuario Exitoso
@@ -46,11 +46,11 @@ Con el objetivo de garantizar una experiencia fluida y libre de errores para los
 | **Automatizado**   | Sí (Selenium)                                                               |
 | **Notas**          | Validado con un correo nuevo. Se requiere validación del mensaje de éxito   |
 
----
 
 ### 🖼️ Evidencias
 
 
+---
 
 
 ## ✅ Test Case: Envío Exitoso Formulario de Contacto
@@ -68,11 +68,11 @@ Con el objetivo de garantizar una experiencia fluida y libre de errores para los
 | **Automatizado**   | Sí (Selenium)                                                                |
 | **Notas**          | Se valida mensaje de respuesta positiva tras el submit                      |
 
----
 
 ### 🖼️ Evidencias
 
 
+---
 
 
 ## ✅ Test Case: Búsqueda de Libros
@@ -90,11 +90,11 @@ Con el objetivo de garantizar una experiencia fluida y libre de errores para los
 | **Automatizado**   | Sí (Selenium)                                                                |
 | **Notas**          | Asegurarse de validar casos sin resultados también                          |
 
----
 
 ### 🖼️ Evidencias
 
 
+---
 
 
 ## ✅ Test Case: Agregar Libro al Carrito
@@ -112,9 +112,8 @@ Con el objetivo de garantizar una experiencia fluida y libre de errores para los
 | **Automatizado**   | Sí (Selenium)                                                                |
 | **Notas**          | Se validó que el contador del carrito se incrementa                         |
 
----
 
 ### 🖼️ Evidencias
 
-
+---
 
