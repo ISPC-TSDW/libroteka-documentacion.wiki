@@ -27,6 +27,7 @@ Con el objetivo de garantizar una experiencia fluida y libre de errores para los
 
 ### 🖼️ Evidencias
 
+Acá va foto o video.
 
 ---
 
@@ -49,6 +50,7 @@ Con el objetivo de garantizar una experiencia fluida y libre de errores para los
 
 ### 🖼️ Evidencias
 
+Acá va foto o video.
 
 ---
 
@@ -71,6 +73,7 @@ Con el objetivo de garantizar una experiencia fluida y libre de errores para los
 
 ### 🖼️ Evidencias
 
+Acá va foto o video.
 
 ---
 
@@ -93,6 +96,7 @@ Con el objetivo de garantizar una experiencia fluida y libre de errores para los
 
 ### 🖼️ Evidencias
 
+Acá va foto o video.
 
 ---
 
@@ -114,6 +118,8 @@ Con el objetivo de garantizar una experiencia fluida y libre de errores para los
 
 
 ### 🖼️ Evidencias
+
+Acá va foto o video.
 
 ---
 
