@@ -8,3 +8,109 @@ Con el objetivo de garantizar una experiencia fluida y libre de errores para los
 📱 Appium: para automatizar pruebas en la aplicación móvil, incluyendo navegación entre pantallas, autenticación y redirección hacia la versión web.
 
 Cada test case incluye su ID, descripción, pasos a seguir, datos de entrada, resultados esperados y estado de validación.
+
+
+## ✅ Test Case: Login Exitoso
+
+| Campo              | Descripción                                                                 |
+|--------------------|------------------------------------------------------------------------------|
+| **ID**             | TC-FRONT-001                                                                |
+| **Módulo**         | Autenticación                                                               |
+| **Título**         | Verificar que el usuario puede iniciar sesión correctamente                 |
+| **Precondiciones** | El usuario debe estar registrado en el sistema                              |
+| **Pasos**          | 1. Navegar a la página de login<br>2. Ingresar email y contraseña válidos<br>3. Hacer clic en "ACCEDER"     |
+| **Datos de entrada** | `email: admin1@admin.com`<br>`contraseña: Superusuario123!`               |
+| **Resultado esperado** | El sistema redirige al usuario al dashboard con sesión iniciada         |
+| **Resultado real** | ✅ Como se esperaba (última ejecución: 05/05/2025)                         |
+| **Automatizado**   | Sí (Selenium)                                                               |
+| **Notas**          | -                                                                           |
+
+---
+
+### 🖼️ Evidencias
+
+Puedes incluir capturas de pantalla, logs o referencias a grabaciones de pruebas automatizadas aquí.
+
+
+## ✅ Test Case: Registro de Usuario Exitoso
+
+| Campo              | Descripción                                                                 |
+|--------------------|------------------------------------------------------------------------------|
+| **ID**             | TC-FRONT-002                                                                |
+| **Módulo**         | Registro de Usuario                                                         |
+| **Título**         | Verificar que un nuevo usuario puede registrarse correctamente              |
+| **Precondiciones** | No estar logueado. No usar un correo ya registrado                          |
+| **Pasos**          | 1. Navegar a la página de registro<br>2. Completar el formulario con datos válidos<br>3. Hacer clic en "Registrarse"     |
+| **Datos de entrada** | `nombre: Ana`, `apellido: Torres`, `email: ana@gmail.com`, `contraseña: Ana2025!`               |
+| **Resultado esperado** | El usuario es redirigido a la pantalla de bienvenida o login            |
+| **Resultado real** | ✅ Como se esperaba (última ejecución: 05/05/2025)                         |
+| **Automatizado**   | Sí (Selenium)                                                               |
+| **Notas**          | Validado con un correo nuevo. Se requiere validación del mensaje de éxito   |
+
+---
+
+### 🖼️ Evidencias
+
+Puedes incluir capturas de pantalla, logs o referencias a grabaciones de pruebas automatizadas aquí.
+
+
+## ✅ Test Case: Envío Exitoso Formulario de Contacto
+
+| Campo              | Descripción                                                                 |
+|--------------------|------------------------------------------------------------------------------|
+| **ID**             | TC-FRONT-003                                                                |
+| **Módulo**         | Formulario de Contacto                                                       |
+| **Título**         | Verificar que el formulario de contacto puede enviarse con datos válidos     |
+| **Precondiciones** | Estar en la sección "Contacto"                                               |
+| **Pasos**          | 1. Completar el formulario con nombre, correo y mensaje<br>2. Enviar<br>3. Confirmar mensaje de éxito |
+| **Datos de entrada** | `nombre: Juan`, `email: juan@gmail.com`, `mensaje: Consulta por libros de ciencia` |
+| **Resultado esperado** | Aparece mensaje: "Tu consulta fue enviada con éxito"                    |
+| **Resultado real** | ✅ Mensaje de confirmación mostrado (07/05/2025)                              |
+| **Automatizado**   | Sí (Selenium)                                                                |
+| **Notas**          | Se valida mensaje de respuesta positiva tras el submit                      |
+
+---
+
+### 🖼️ Evidencias
+
+Puedes incluir capturas de pantalla, logs o referencias a grabaciones de pruebas automatizadas aquí.
+
+
+## ✅ Test Case: Búsqueda de Libros
+
+| Campo              | Descripción                                                                 |
+|--------------------|------------------------------------------------------------------------------|
+| **ID**             | TC-FRONT-004                                                                 |
+| **Módulo**         | Buscador de Libros                                                           |
+| **Título**         | Verificar que se pueden buscar libros por título o autor                     |
+| **Precondiciones** | Estar en la página principal o en la barra de búsqueda                       |
+| **Pasos**          | 1. Escribir "García Márquez" en la barra de búsqueda<br>2. Hacer clic en buscar o presionar Enter |
+| **Datos de entrada** | `texto de búsqueda: García Márquez`                                       |
+| **Resultado esperado** | Se muestran libros relacionados con el autor                             |
+| **Resultado real** | ✅ Resultados relevantes mostrados (07/05/2025)                              |
+| **Automatizado**   | Sí (Selenium)                                                                |
+| **Notas**          | Asegurarse de validar casos sin resultados también                          |
+
+---
+
+### 🖼️ Evidencias
+
+Puedes incluir capturas de pantalla, logs o referencias a grabaciones de pruebas automatizadas aquí.
+
+
+## ✅ Test Case: Agregar Libro al Carrito
+
+| Campo              | Descripción                                                                 |
+|--------------------|------------------------------------------------------------------------------|
+| **ID**             | TC-FRONT-005                                                                 |
+| **Módulo**         | Carrito de Compras                                                           |
+| **Título**         | Verificar que se puede agregar un libro al carrito desde el catálogo         |
+| **Precondiciones** | Estar logueado y navegando el catálogo                                       |
+| **Pasos**          | 1. Buscar un libro<br>2. Hacer clic en "Agregar al carrito"<br>3. Verificar actualización del ícono o lista del carrito |
+| **Datos de entrada** | `libro: Cien años de soledad`                                              |
+| **Resultado esperado** | El carrito muestra el libro agregado correctamente                      |
+| **Resultado real** | ✅ Libro agregado y visible en el carrito (09/05/2025)                       |
+| **Automatizado**   | Sí (Selenium)                                                                |
+| **Notas**          | Se validó que el contador del carrito se incrementa                         |
+
+---
