@@ -29,7 +29,7 @@ Cada test case incluye su ID, descripción, pasos a seguir, datos de entrada, re
 
 ### 🖼️ Evidencias
 
-Puedes incluir capturas de pantalla, logs o referencias a grabaciones de pruebas automatizadas aquí.
+
 
 
 ## ✅ Test Case: Registro de Usuario Exitoso
@@ -51,7 +51,7 @@ Puedes incluir capturas de pantalla, logs o referencias a grabaciones de pruebas
 
 ### 🖼️ Evidencias
 
-Puedes incluir capturas de pantalla, logs o referencias a grabaciones de pruebas automatizadas aquí.
+
 
 
 ## ✅ Test Case: Envío Exitoso Formulario de Contacto
@@ -73,7 +73,7 @@ Puedes incluir capturas de pantalla, logs o referencias a grabaciones de pruebas
 
 ### 🖼️ Evidencias
 
-Puedes incluir capturas de pantalla, logs o referencias a grabaciones de pruebas automatizadas aquí.
+
 
 
 ## ✅ Test Case: Búsqueda de Libros
@@ -95,7 +95,7 @@ Puedes incluir capturas de pantalla, logs o referencias a grabaciones de pruebas
 
 ### 🖼️ Evidencias
 
-Puedes incluir capturas de pantalla, logs o referencias a grabaciones de pruebas automatizadas aquí.
+
 
 
 ## ✅ Test Case: Agregar Libro al Carrito
@@ -114,3 +114,8 @@ Puedes incluir capturas de pantalla, logs o referencias a grabaciones de pruebas
 | **Notas**          | Se validó que el contador del carrito se incrementa                         |
 
 ---
+
+### 🖼️ Evidencias
+
+
+
