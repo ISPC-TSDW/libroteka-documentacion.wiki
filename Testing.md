@@ -28,7 +28,7 @@ Con el objetivo de garantizar una experiencia fluida y libre de errores para los
 ### 🖼️ Evidencias
 
 
-https://github.com/user-attachments/assets/5661f602-cfe3-4ab0-a4fc-222787ebae5a
+https://github.com/user-attachments/assets/51a710eb-74fb-4ee5-81db-1e3f1ae130d3
 
 
 ---
@@ -75,7 +75,9 @@ https://github.com/user-attachments/assets/5661f602-cfe3-4ab0-a4fc-222787ebae5a
 
 ### 🖼️ Evidencias
 
-Acá va foto o video.
+
+https://github.com/user-attachments/assets/421f14de-e596-4ba2-bf3c-414fadee9869
+
 
 ---
 
