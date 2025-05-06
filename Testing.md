@@ -27,7 +27,9 @@ Con el objetivo de garantizar una experiencia fluida y libre de errores para los
 
 ### 🖼️ Evidencias
 
-Acá va foto o video.
+
+https://github.com/user-attachments/assets/5661f602-cfe3-4ab0-a4fc-222787ebae5a
+
 
 ---
 
@@ -45,12 +47,12 @@ Acá va foto o video.
 | **Resultado esperado** | El usuario es redirigido a la pantalla de bienvenida o login            |
 | **Resultado real** | ✅ Como se esperaba (última ejecución: 05/05/2025)                         |
 | **Automatizado**   | Sí (Selenium)                                                               |
-| **Notas**          | Validado con un correo nuevo. Se requiere validación del mensaje de éxito   |
+| **Notas**          | -                                                                           |
 
 
 ### 🖼️ Evidencias
 
-Acá va foto o video.
+[Acá va foto o video.]
 
 ---
 
