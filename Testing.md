@@ -68,7 +68,7 @@ https://github.com/user-attachments/assets/4cb46876-c218-4ce0-9d5c-de33f53c9f40
 | **Pasos**          | 1. Completar el formulario con nombre, correo y mensaje<br>2. Enviar<br>3. Confirmar mensaje de éxito |
 | **Datos de entrada** | `nombre: Juan`, `email: juan@gmail.com`, `mensaje: Consulta por libros de ciencia` |
 | **Resultado esperado** | Aparece mensaje: "Tu consulta fue enviada con éxito"                    |
-| **Resultado real** | ✅ Mensaje de confirmación mostrado (07/05/2025)                              |
+| **Resultado real** | ✅ Mensaje de confirmación mostrado (06/05/2025)                              |
 | **Automatizado**   | Sí (Selenium)                                                                |
 | **Notas**          | Se valida mensaje de respuesta positiva tras el submit                      |
 
