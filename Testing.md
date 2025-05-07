@@ -76,7 +76,7 @@ https://github.com/user-attachments/assets/4cb46876-c218-4ce0-9d5c-de33f53c9f40
 ### 🖼️ Evidencias
 
 
-https://github.com/user-attachments/assets/421f14de-e596-4ba2-bf3c-414fadee9869
+
 
 
 ---
