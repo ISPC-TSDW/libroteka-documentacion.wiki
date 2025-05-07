@@ -20,7 +20,7 @@ Con el objetivo de garantizar una experiencia fluida y libre de errores para los
 | **Pasos**          | 1. Navegar a la página de login<br>2. Ingresar email y contraseña válidos<br>3. Hacer clic en "ACCEDER"     |
 | **Datos de entrada** | `email: admin1@admin.com`<br>`contraseña: Superusuario123!`               |
 | **Resultado esperado** | El sistema redirige al usuario al dashboard con sesión iniciada         |
-| **Resultado real** | ✅ Como se esperaba (última ejecución: 05/05/2025)                         |
+| **Resultado real** | ✅ Como se esperaba (última ejecución: 07/05/2025)                         |
 | **Automatizado**   | Sí (Selenium)                                                               |
 | **Notas**          | -                                                                           |
 
@@ -28,7 +28,7 @@ Con el objetivo de garantizar una experiencia fluida y libre de errores para los
 ### 🖼️ Evidencias
 
 
-https://github.com/user-attachments/assets/51a710eb-74fb-4ee5-81db-1e3f1ae130d3
+https://github.com/user-attachments/assets/4cb46876-c218-4ce0-9d5c-de33f53c9f40
 
 
 ---
@@ -45,7 +45,7 @@ https://github.com/user-attachments/assets/51a710eb-74fb-4ee5-81db-1e3f1ae130d3
 | **Pasos**          | 1. Navegar a la página de registro<br>2. Completar el formulario con datos válidos<br>3. Hacer clic en "Registrarse"     |
 | **Datos de entrada** | `nombre: Ana`, `apellido: Torres`, `email: ana@gmail.com`, `contraseña: Ana2025!`               |
 | **Resultado esperado** | El usuario es redirigido a la pantalla de bienvenida o login            |
-| **Resultado real** | ✅ Como se esperaba (última ejecución: 05/05/2025)                         |
+| **Resultado real** | ✅ Como se esperaba (última ejecución: 07/05/2025)                         |
 | **Automatizado**   | Sí (Selenium)                                                               |
 | **Notas**          | -                                                                           |
 
