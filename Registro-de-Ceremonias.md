@@ -61,6 +61,10 @@ Requerimientos del Sprint 1: Durante este sprint nos enfocamos en el desarrollo 
 * Se habló de ir armando el APK android.
 * Se actualiza la url de api en front.
 
+## Daily 07/5:
+* Se comienza con los test funcionales en la web.
+
+
 ## Review
 
 
