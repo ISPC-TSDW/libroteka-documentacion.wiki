@@ -45,7 +45,7 @@ https://github.com/user-attachments/assets/4cb46876-c218-4ce0-9d5c-de33f53c9f40
 | **Pasos**          | 1. Navegar a la página de registro<br>2. Completar el formulario con datos válidos<br>3. Hacer clic en "Registrarse"     |
 | **Datos de entrada** | `nombre: Ana`, `apellido: Torres`, `email: ana@gmail.com`, `contraseña: Ana2025!`               |
 | **Resultado esperado** | El usuario es redirigido a la pantalla de bienvenida o login            |
-| **Resultado real** | ✅ Como se esperaba (última ejecución: 07/05/2025)                         |
+| **Resultado real** | ✅ Como se esperaba (última ejecución: 07/05/2025)                          |
 | **Automatizado**   | Sí (Selenium)                                                               |
 | **Notas**          | -                                                                           |
 
@@ -59,18 +59,18 @@ https://github.com/user-attachments/assets/4cb46876-c218-4ce0-9d5c-de33f53c9f40
 
 ## ✅ Test Case: Envío Exitoso Formulario de Contacto
 
-| Campo              | Descripción                                                                 |
+| Campo              | Descripción                                                                  |
 |--------------------|------------------------------------------------------------------------------|
-| **ID**             | TC-FRONT-003                                                                |
+| **ID**             | TC-FRONT-003                                                                 |
 | **Módulo**         | Formulario de Contacto                                                       |
 | **Título**         | Verificar que el formulario de contacto puede enviarse con datos válidos     |
 | **Precondiciones** | Estar en la sección "Contacto"                                               |
 | **Pasos**          | 1. Completar el formulario con nombre, correo y mensaje<br>2. Enviar<br>3. Confirmar mensaje de éxito |
 | **Datos de entrada** | `nombre: Juan`, `email: juan@gmail.com`, `mensaje: Consulta por libros de ciencia` |
-| **Resultado esperado** | Aparece mensaje: "Tu consulta fue enviada con éxito"                    |
-| **Resultado real** | ✅ Mensaje de confirmación mostrado (07/05/2025)                              |
+| **Resultado esperado** | Aparece mensaje: "Tu consulta fue enviada con éxito"                     |
+| **Resultado real** | ✅ Mensaje de confirmación mostrado (07/05/2025)                             |
 | **Automatizado**   | Sí (Selenium)                                                                |
-| **Notas**          | Se valida mensaje de respuesta positiva tras el submit                      |
+| **Notas**          | Se valida mensaje de respuesta positiva tras el submit                       |
 
 
 ### 🖼️ Evidencias
@@ -84,23 +84,50 @@ https://github.com/user-attachments/assets/5a4c7c73-995b-4e94-abae-4eb9e2d9d29b
 
 ## ✅ Test Case: Búsqueda de Libros
 
-| Campo              | Descripción                                                                 |
+| Campo              | Descripción                                                                  |
 |--------------------|------------------------------------------------------------------------------|
 | **ID**             | TC-FRONT-004                                                                 |
 | **Módulo**         | Buscador de Libros                                                           |
 | **Título**         | Verificar que se pueden buscar libros por título o autor                     |
 | **Precondiciones** | Estar en la página principal o en la barra de búsqueda                       |
-| **Pasos**          | 1. Escribir "García Márquez" en la barra de búsqueda<br>2. Hacer clic en buscar o presionar Enter |
-| **Datos de entrada** | `texto de búsqueda: García Márquez`                                        |
-| **Resultado esperado** | Se muestran libros relacionados con el autor                             |
-| **Resultado real** | ✅ Resultados relevantes mostrados (07/05/2025)                              |
+| **Pasos**          | 1. Escribir "Cien años de soledad" en la barra de búsqueda<br>2. Hacer clic en buscar o presionar Enter |
+| **Datos de entrada** | `texto de búsqueda: Cien años de soledad`                                  |
+| **Resultado esperado** | Se muestra el libro buscado                                              |
+| **Resultado real** | ✅ Resultados relevantes mostrados (08/05/2025)                              |
 | **Automatizado**   | Sí (Selenium)                                                                |
 | **Notas**          | Asegurarse de validar casos sin resultados también                           |
 
 
 ### 🖼️ Evidencias
 
+
+https://github.com/user-attachments/assets/57ced92d-3e86-4525-b82f-563e032d9876
+
+
+---
+
+
+## ❌ Test Case: Búsqueda sin Resultados
+
+| Campo              | Descripción                                                                  |
+|--------------------|------------------------------------------------------------------------------|
+| **ID**             | TC-FRONT-005                                                                 |
+| **Módulo**         | Buscador de Libros                                                           |
+| **Título**         | Verificar comportamiento cuando no hay libros que coincidan                  |
+| **Precondiciones** | Usuario en la página principal                                               |
+| **Pasos**          | 1. Ingresar un libro inventado<br>2. Presionar buscar                        |
+| **Datos de entrada** | `texto: LibroInexistente1234`                                              |
+| **Resultado esperado** | Mensaje "No se encontraron resultados"                                   |
+| **Resultado real** | ✅ Mensaje correctamente mostrado (09/05/2025)                               |
+| **Automatizado**   | Sí (Selenium)                                                                |
+| **Notas**          | -              |
+
+
+### 🖼️ Evidencias
+
+
 Acá va foto o video.
+
 
 ---
 
@@ -109,16 +136,16 @@ Acá va foto o video.
 
 | Campo              | Descripción                                                                 |
 |--------------------|------------------------------------------------------------------------------|
-| **ID**             | TC-FRONT-005                                                                 |
+| **ID**             | TC-FRONT-006                                                                 |
 | **Módulo**         | Carrito de Compras                                                           |
 | **Título**         | Verificar que se puede agregar un libro al carrito desde el catálogo         |
 | **Precondiciones** | Estar logueado y navegando el catálogo                                       |
 | **Pasos**          | 1. Buscar un libro<br>2. Hacer clic en "Agregar al carrito"<br>3. Verificar actualización del ícono o lista del carrito |
 | **Datos de entrada** | `libro: Cien años de soledad`                                              |
-| **Resultado esperado** | El carrito muestra el libro agregado correctamente                      |
+| **Resultado esperado** | El carrito muestra el libro agregado correctamente                       |
 | **Resultado real** | ✅ Libro agregado y visible en el carrito (09/05/2025)                       |
 | **Automatizado**   | Sí (Selenium)                                                                |
-| **Notas**          | Se validó que el contador del carrito se incrementa                         |
+| **Notas**          | Se validó que el contador del carrito se incrementa                          |
 
 
 ### 🖼️ Evidencias
