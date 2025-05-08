@@ -91,11 +91,11 @@ https://github.com/user-attachments/assets/5a4c7c73-995b-4e94-abae-4eb9e2d9d29b
 | **Título**         | Verificar que se pueden buscar libros por título o autor                     |
 | **Precondiciones** | Estar en la página principal o en la barra de búsqueda                       |
 | **Pasos**          | 1. Escribir "García Márquez" en la barra de búsqueda<br>2. Hacer clic en buscar o presionar Enter |
-| **Datos de entrada** | `texto de búsqueda: García Márquez`                                       |
+| **Datos de entrada** | `texto de búsqueda: García Márquez`                                        |
 | **Resultado esperado** | Se muestran libros relacionados con el autor                             |
 | **Resultado real** | ✅ Resultados relevantes mostrados (07/05/2025)                              |
 | **Automatizado**   | Sí (Selenium)                                                                |
-| **Notas**          | Asegurarse de validar casos sin resultados también                          |
+| **Notas**          | Asegurarse de validar casos sin resultados también                           |
 
 
 ### 🖼️ Evidencias
