@@ -64,6 +64,9 @@ Requerimientos del Sprint 1: Durante este sprint nos enfocamos en el desarrollo 
 ## Daily 07/5:
 * Se comienza con los test funcionales en la web.
 
+## Daily 09/5:
+* Se vieron los puntos faltantes.
+* Se subieron test de login y registro.
 
 ## Review
 
