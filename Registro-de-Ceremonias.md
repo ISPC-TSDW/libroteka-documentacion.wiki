@@ -68,9 +68,11 @@ Requerimientos del Sprint 1: Durante este sprint nos enfocamos en el desarrollo 
 * Se vieron los puntos faltantes.
 * Se subieron test de login y registro.
 
-## Daily 12/5:
+## Daily 11/5:
 * Se arma el APK android.
 * Se suben los test restantes.
+
+## Daily 13/5:
 * Se agregan diagramas a la wiki.
 
 ## Review
