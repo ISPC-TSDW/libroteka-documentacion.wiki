@@ -34,17 +34,17 @@ https://github.com/user-attachments/assets/4cb46876-c218-4ce0-9d5c-de33f53c9f40
 ---
 
 
-## ✅ Test Case: Registro de Usuario Exitoso
+## ❌ Test Case: Registro de Usuario Fallido
 
 | Campo              | Descripción                                                                 |
 |--------------------|------------------------------------------------------------------------------|
 | **ID**             | TC-FRONT-002                                                                |
-| **Módulo**         | Registro de Usuario                                                         |
+| **Módulo**         | Registro de Usuario Fallido                                                 |
 | **Título**         | Verificar que un nuevo usuario puede registrarse correctamente              |
 | **Precondiciones** | No estar logueado. No usar un correo ya registrado                          |
 | **Pasos**          | 1. Navegar a la página de registro<br>2. Completar el formulario con datos válidos<br>3. Hacer clic en "Registrarse"     |
 | **Datos de entrada** | `nombre: Ana`, `apellido: Torres`, `email: ana@gmail.com`, `contraseña: Ana2025!`               |
-| **Resultado esperado** | El usuario es redirigido a la pantalla de bienvenida o login            |
+| **Resultado esperado** | Mensaje de error para que el usuario revise los datos ingresados.        |
 | **Resultado real** | ✅ Como se esperaba (última ejecución: 07/05/2025)                          |
 | **Automatizado**   | Sí (Selenium)                                                               |
 | **Notas**          | -                                                                           |
@@ -52,7 +52,10 @@ https://github.com/user-attachments/assets/4cb46876-c218-4ce0-9d5c-de33f53c9f40
 
 ### 🖼️ Evidencias
 
-[Acá va foto o video.]
+
+https://github.com/user-attachments/assets/63e78675-6d27-4127-bb2b-3c0dbe62af0b
+
+
 
 ---
 
