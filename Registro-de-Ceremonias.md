@@ -73,7 +73,7 @@ Requerimientos del Sprint 1: Durante este sprint nos enfocamos en el desarrollo 
 * Se suben los test restantes.
 
 ## Daily 13/5:
-* Se agregan diagramas a la wiki.
+* Se agregan los siguientes diagramas a la wiki: Diagrama Caso de Uso, Diagrama de Clases, Diagrama Entidad Relación, Diagrama ER y Script de la BBDD
 
 ## Review
 
