@@ -28,7 +28,7 @@ Requerimientos del Sprint 0: Se reorganizó el grupo y se definieron las mejoras
 ## Review
 * No realizamos review ya que no hubo desarrollo.
 
-## [Retrospective](https://miro.com/welcomeonboard/TitFSXRmZXhrWEw5UE9FdDBjaEdha0w2S3VxNE8rejhMNXB5b1p2Y3VkcFdTaUNOUzI3a3duTzZ3NDF3bUs3YkRuQWdoNSt2TGxyamVzOUxsOFQySHdsVTJxWjNjK3VKdXlEWUE4eDFnZHQzM08veW44NDBVOHoxWUFobCsrNlZNakdSWkpBejJWRjJhRnhhb1UwcS9BPT0hdjE=?share_link_id=421310049286)
+## [Retrospective](https://miro.com/welcomeonboard/TitFSXRmZXhrWEw5UE9FdDBjaEdha0w2S3VxNE8rejhMNXB5b1p2Y3VkcFdTaUNOUzI3a3duTzZ3NDF3bUs3YkRuQWdoNSt2TGxyamVzOUxsOFQySHdsVTJxWjNjK3VKdXlEWUE4eDFnZHNVbVIxT21TaExoVndkcmh3WGRiZC9Bd044SHFHaVlWYWk0d3NxeHNmeG9BPT0hdjE=?share_link_id=216777143202)
 
 
 # SPRINT 1
@@ -77,9 +77,7 @@ Requerimientos del Sprint 1: Durante este sprint nos enfocamos en el desarrollo 
 
 ## Review
 
-
-## Retrospective
-
+## [Retrospective](https://miro.com/welcomeonboard/Z0w3dzN2SlpQN1ovTE5rTVAycFBQUjNTdFpUWmpRT3pRckxIcWxnQjF1MEk1dnhRcWU4aW45QVhwQ1B3UjNuL1daZHBCTkx5dkNHa3lnRjkybGNQT3dsVTJxWjNjK3VKdXlEWUE4eDFnZHQrejkrTU9hdkJpMHV4clZ1NlJpSmdNakdSWkpBejJWRjJhRnhhb1UwcS9BPT0hdjE=?share_link_id=964355798100)
 
 # SPRINT 2
 
