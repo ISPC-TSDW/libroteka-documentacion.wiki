@@ -33,7 +33,7 @@ Requerimientos del Sprint 0: Se reorganizó el grupo y se definieron las mejoras
 
 # SPRINT 1
 
-## Scrum Planning - Inicio 23/04/2025 - Cierre 12/05/2025 🗓️
+## Scrum Planning - Inicio 23/04/2025 - Cierre 14/05/2025 🗓️
 Requerimientos del Sprint 1: Durante este sprint nos enfocamos en el desarrollo de la aplicación web SPA de Libroteka, atendiendo a las consignas planteadas en el módulo de Programador Web, y priorizando la implementación de mejoras clave tanto en frontend como en backend. Se trabajó sobre las siguientes funcionalidades y requerimientos:
 
 ## Frontend
@@ -81,8 +81,15 @@ Requerimientos del Sprint 1: Durante este sprint nos enfocamos en el desarrollo 
 
 # SPRINT 2
 
-## Scrum Planning - Inicio 13/05/2025 - Cierre 02/06/2025 🗓️
-Requerimientos del Sprint 2: 
+## Scrum Planning - Inicio 15/05/2025 - Cierre 04/06/2025 🗓️
+Requerimientos del Sprint 2: Durante este sprint, el enfoque principal se centró en avanzar con la aplicación móvil del proyecto Libroteka, según los requerimientos establecidos en el módulo de Programador de Aplicaciones Móviles. Se priorizaron mejoras clave relacionadas con la funcionalidad, seguridad, testing y experiencia de usuario.
+* Pantalla de Activity inicial: presentación con login, y navegabilidad entre todas las activitys.
+* CRUD funcional con persistencia de datos
+* Revisar enunciado del Módulo de Programador de Aplicaciones Móviles
+* Agregar un botón para que lo redireccione a la aplicación web/Web institucional.
+* Realizar al menos tres casos de Testing para la aplicación Web y otros 3 para la App Móvil.
+* Especificar en la sección de la Wiki, en algún punto la seguridad aplicada tanto en la aplicación Web como en la App Móvil.
+
 
 ## Review
 
