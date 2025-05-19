@@ -1,1 +1,48 @@
-Ciberseguridad Web y App
+# 🔐 Plan de Seguridad
+
+La aplicación **Libroteka** fue desarrollada con el objetivo de proteger la información del usuario y garantizar una navegación segura, eficiente y confiable. A continuación, se detallan las políticas de seguridad aplicadas tanto en la versión web como en la versión móvil, en sintonía con los principios de confidencialidad, integridad y disponibilidad que exige la norma ISO/IEC 27001.
+
+## 1. Autenticación y Control de Acceso (JWT)
+Se implementó autenticación basada en **JSON Web Tokens (JWT)** para garantizar que sólo los usuarios autorizados puedan acceder a áreas protegidas de la plataforma.
+
+- Al iniciar sesión, el servidor genera un token JWT firmado, que es almacenado en el cliente de forma segura.
+- Todas las rutas sensibles del frontend están protegidas y requieren un token válido para acceder.
+- El backend valida los tokens en cada solicitud. Si el token expiró o fue manipulado, la sesión es rechazada automáticamente.
+- La autenticación se gestiona sin almacenar sesiones en el servidor, favoreciendo escalabilidad y eficiencia.
+
+## 2. Protección de Datos y Privacidad
+- Se utiliza **HTTPS obligatorio** en todos los entornos.
+- Los formularios de login y registro tienen **validaciones en cliente y servidor**.
+
+## 3. Políticas de Contraseña
+- Longitud mínima de 12 caracteres.
+- Inclusión de mayúsculas y minúsculas.
+- Inclusión de caracteres especiales y números.
+
+## 4. Gestión de Permisos y Roles
+- **Administrador**: acceso total.
+- **Usuario estándar**: acceso restringido.
+
+## 5. Prevención de Vulnerabilidades Web
+- Protección contra **XSS**, **CSRF**, **inyección SQL**.
+- Uso de `HttpOnly`, `Secure` en cookies.
+- Cabeceras de seguridad HTTP activas.
+
+## 6. Manejo Seguro de Tokens en Android
+- Uso de Secure Storage.
+- Manejo centralizado de tokens en Retrofit.
+- Mensajes de error detallados ante fallas de autenticación.
+
+---
+
+## Mantenimiento de la Seguridad
+
+La seguridad se considera un proceso continuo. Las siguientes actividades se realizan de forma regular:
+
+* Monitoreo y Detección: Seguimiento activo de logs, alertas e integridad.
+* Respuesta a Incidentes: Plan documentado de acción ante incidentes de seguridad.
+* Gestor de Vulnerabilidades: Ciclo de identificación, clasificación y remediación.
+* Actualizaciones y Parches: Se aplican de forma programada y proactiva.
+* Revisión del Plan: Evaluación semestral de este plan de seguridad.
+* Capacitación Continua: Formación al equipo sobre buenas prácticas y amenazas emergentes.
+
