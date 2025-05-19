@@ -3,9 +3,9 @@ En esta sección se documentan los casos de prueba funcionales desarrollados par
 
 Con el objetivo de garantizar una experiencia fluida y libre de errores para los usuarios, se están implementando pruebas automatizadas utilizando las siguientes herramientas:
 
-🖥️ Selenium: para realizar pruebas funcionales en la versión web, validando interacciones como registro, login, búsqueda de libros, gestión del carrito y proceso de compra.
+🖥️ Selenium: para realizar pruebas funcionales en la versión web, validando interacciones como registro, login y búsqueda de libros.
 
-📱 Appium: para automatizar pruebas en la aplicación móvil, incluyendo navegación entre pantallas, autenticación y redirección hacia la versión web.
+📱 Appium: para automatizar pruebas en la aplicación móvil, incluyendo navegación entre pantallas, redirección hacia la versión web y validar el correcto funcionamiento del botón "Comprar en la web".
 
 
 
