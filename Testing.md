@@ -5,8 +5,6 @@ Con el objetivo de garantizar una experiencia fluida y libre de errores para los
 
 🖥️ Selenium: para realizar pruebas funcionales en la versión web, validando interacciones como registro, login y búsqueda de libros.
 
-📱 Appium: para automatizar pruebas en la aplicación móvil, incluyendo navegación entre pantallas, redirección hacia la versión web y validar el correcto funcionamiento del botón "Comprar en la web".
-
 
 
 ## ✅ Test Case: Login Exitoso
@@ -158,8 +156,10 @@ Acá va foto o video.
 
 ---
 
+## Test Cases para App Móvil
 
-TEST CASE APP MÓVIL - APPIUM
+📱 Appium: para automatizar pruebas en la aplicación móvil, incluyendo registro, login, navegación entre pantallas, redirección hacia la versión web y validar el correcto funcionamiento del botón "Comprar en la web".
+
 
 ## ✅ Test Case: Registro de Usuario App Móvil
 
