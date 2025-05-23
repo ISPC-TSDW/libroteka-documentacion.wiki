@@ -155,5 +155,125 @@ Acá va foto o video.
 
 Acá va foto o video.
 
+
 ---
+
+
+TEST CASE APP MÓVIL - APPIUM
+
+## ✅ Test Case: Registro de Usuario App Móvil
+
+| Campo              | Descripción                                                                 |
+|--------------------|------------------------------------------------------------------------------|
+| **ID**             | TC-FRONT-007                                                                 |
+| **Módulo**         | Registro                                                                     |
+| **Título**         | Verificar que un nuevo usuario pueda registrarse correctamente.              |
+| **Precondiciones** | La app debe estar instalada y en la pantalla de inicio.                      |
+| **Pasos**          | 1. Abrir la aplicación.<br>2. Tocar el botón "Registrarse".<br>3. Ingresar nombre, apellido, dni, email y contraseña.<br>4. Confirmar el registro.<br>5. Verificar redirección a la pantalla principal.                         |
+| **Datos de entrada** | Nombre: Juan<br>Apellido: Pérez<br>Dni: 32587498<br>Email: juan.perez@example.com<br>Contraseña: Password912*                                             |
+| **Resultado esperado** | El usuario debe registrarse correctamente.                               |
+| **Resultado real** | ✅ Registro exitoso - 2025-05-25                                             |
+| **Automatizado**   | Sí (Appium)                                                                   |
+| **Notas**          | Tiempo de respuesta aceptable. Validación de campos correcta.                 |
+
+
+### 🖼️ Evidencia
+
+Acá va foto o video.
+
+
+---
+
+
+## ✅ Test Case: Inicio de Sesión App Móvil
+
+| Campo              | Descripción                                                                 |
+|--------------------|------------------------------------------------------------------------------|
+| **ID**             | TC-FRONT-008                                                                 |
+| **Módulo**         | Login                                                                        |
+| **Título**         | Validar que un usuario existente pueda iniciar sesión correctamente.         |
+| **Precondiciones** | El usuario debe estar registrado previamente.                                |
+| **Pasos**          | 1. Abrir la aplicación.<br>2. Ingresar email y contraseña válidos.<br>3. Tocar el botón "Iniciar sesión".                                                           |
+| **Datos de entrada** | Email: juan.perez@example.com<br>Contraseña: Password912*                  |
+| **Resultado esperado** | El usuario accede correctamente a su cuenta.                             |
+| **Resultado real** | ✅ Inicio de sesión exitoso - 2025-05-25                                     |
+| **Automatizado**   | Sí (Appium)                                                                  |
+| **Notas**          | Tiempo de carga óptimo. Interfaz clara.                                      |
+
+
+### 🖼️ Evidencia
+
+Acá va foto o video.
+
+---
+
+
+## ✅ Test Case: Edición de Perfil
+
+| Campo              | Descripción                                                                 |
+|--------------------|------------------------------------------------------------------------------|
+| **ID**             | TC-FRONT-009                                                                 |
+| **Módulo**         | Perfil de Usuario                                                            |
+| **Título**         | Verificar que el usuario pueda editar correctamente su información de contacto. |
+| **Precondiciones** | El usuario debe haber iniciado sesión.                                       |
+| **Pasos**          | 1. Ir a la sección de perfil.<br>2. Modificar el número de teléfono.<br>3. Guardar cambios.  |
+| **Datos de entrada** | Categoría: Avanzado<br>Ubicación: Rosario<br>Contacto: +5493411234567      |
+| **Resultado esperado** | Los cambios deben guardarse correctamente y mantenerse al volver a abrir el perfil.      |
+| **Resultado real** | ✅ Edición guardada y persistente - 2025-05-26                               |
+| **Automatizado**   | Sí (Appium)                                                                  |
+| **Notas**          | Los datos se mantienen después de cerrar y reabrir sesión.                   |
+
+
+### 🖼️ Evidencia
+
+Acá va foto o video.
+
+---
+
+
+## ✅ Test Case: Navegación entre pantallas
+
+| Campo              | Descripción                                                                 |
+|--------------------|------------------------------------------------------------------------------|
+| **ID**             | TC-FRONT-010                                                                 |
+| **Módulo**         | Interfaz de usuario                                                          |
+| **Título**         | Validar que la navegación entre pantallas funciona correctamente.            |
+| **Precondiciones** | El usuario debe haber iniciado sesión.                                          |
+| **Pasos**          | 1. Iniciar sesión.<br>2. Navegar por Inicio, Catálogo, Perfil.<br>3. Regresar a pantalla principal.                                                           |
+| **Datos de entrada** | No aplica                                                                   |
+| **Resultado esperado** | Todas las pantallas deben abrirse correctamente y mostrar su contenido.   |
+| **Resultado real** | ✅ Navegación fluida - 2025-05-25                                             |
+| **Automatizado**   | Sí (Appium)                                                                   |
+| **Notas**          | Sin errores ni cierres inesperados. Buen tiempo de carga.                     |
+
+
+### 🖼️ Evidencia
+
+Acá va foto o video.
+
+---
+
+
+## ✅ Test Case: Redirección a la web
+
+| Campo              | Descripción                                                                 |
+|--------------------|------------------------------------------------------------------------------|
+| **ID**             | TC-FRONT-011                                                                                      |
+| **Módulo**         | Funcionalidad externa                                                                             |
+| **Título**         | Validar que el botón 'Comprar en la web' abre correctamente el navegador.                         |
+| **Precondiciones** | El usuario debe haber iniciado sesión.                                                               |
+| **Pasos**          | 1. Ir a la sección con el botón.<br>2. Tocar 'Comprar en la web'.<br>3. Verificar apertura del navegador.                                                           |
+| **Datos de entrada** | No aplica                                                                                       |
+| **Resultado esperado** | El navegador se abre con la URL correcta.                                                     |
+| **Resultado real** | ✅ Navegador redirige correctamente - 2025-05-28                                                  |
+| **Automatizado**   | Sí (Appium)                                                                                       |
+| **Notas**          | Redirección a https://libroteka-frontend-prod.onrender.com/ funcionando correctamente.            |
+
+
+### 🖼️ Evidencia
+
+Acá va foto o video.
+
+---
+
 
