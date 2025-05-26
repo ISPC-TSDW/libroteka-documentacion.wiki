@@ -40,7 +40,7 @@ Prioridad: ALTA
 ## Escenarios:
 * El registro debe contener un mail válido.
 * El registro solo debe permitir una contraseña que cumpla estas características: 12 caracteres, 1 mayúscula,1 minúscula, 1 carácter especial y 1 numero.
-* Solo iniciar sesión si Email o Contraseña son correctos.
+* Solo iniciar sesión si Email y Contraseña son correctos.
 * Búsqueda de libro existente.
 * Navegar entre pantallas
 
