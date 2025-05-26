@@ -90,6 +90,17 @@ Requerimientos del Sprint 2: Durante este sprint, el enfoque principal se centr�
 * Realizar al menos tres casos de Testing para la aplicación Web y otros 3 para la App Móvil.
 * Especificar en la sección de la Wiki, en algún punto la seguridad aplicada tanto en la aplicación Web como en la App Móvil.
 
+## Daily 19/5:
+* El equipo se reúne para ver los requerimientos planteados para este Sprint.
+* Se asignaron las tareas a los integrantes del equipo.
+
+## Daily 22/5:
+* Se solucionaron problemas para levantar la app local
+* Se comenzó con la redacción de los casos de prueba funcionales para App Móvil con Appium.
+* Se acordó el diseño del botón que redirige a la versión web.
+
+## Daily 26/5:
+* Se comenzó con la redacción de los casos de prueba funcionales para App Móvil con Appium.
 
 ## Review
 
