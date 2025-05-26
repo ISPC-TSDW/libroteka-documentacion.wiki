@@ -99,8 +99,7 @@ Requerimientos del Sprint 2: Durante este sprint, el enfoque principal se centr�
 * Se comenzó con la redacción de los casos de prueba funcionales para App Móvil con Appium.
 * Se acordó el diseño del botón que redirige a la versión web.
 
-## Daily 26/5:
-* Se comenzó con la redacción de los casos de prueba funcionales para App Móvil con Appium.
+
 
 ## Review
 
