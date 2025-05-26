@@ -144,7 +144,7 @@ Acá va foto o video.
 | **Pasos**          | 1. Buscar un libro<br>2. Hacer clic en "Agregar al carrito"<br>3. Verificar actualización del ícono o lista del carrito |
 | **Datos de entrada** | `libro: El Hobbit`                                              |
 | **Resultado esperado** | El carrito muestra el libro agregado correctamente                       |
-| **Resultado real** | ✅ Libro agregado y visible en el carrito (11/05/2025)                       |
+| **Resultado real** | ✅ Libro agregado y visible en el carrito (30/05/2025)                       |
 | **Automatizado**   | Sí (Selenium)                                                                |
 | **Notas**          | Se validó que el contador del carrito se incrementa                          |
 
