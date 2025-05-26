@@ -1,6 +1,6 @@
 # SPRINT 0
 
-## Scrum Planning - Inicio 11/04/2025 - Cierre 21/04/2025 🗓️
+## Scrum Planning - Inicio 11/04/2025 - Cierre 22/04/2025 🗓️
 Requerimientos del Sprint 0: Se reorganizó el grupo y se definieron las mejoras a implementar en los proyectos Web y Móvil. Además, se creó el Product Backlog con las User Stories correspondientes y un nuevo repositorio destinado a la documentación general del proyecto.
 
 
