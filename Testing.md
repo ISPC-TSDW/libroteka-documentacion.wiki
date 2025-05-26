@@ -217,7 +217,7 @@ Acá va foto o video.
 | **Título**         | Verificar que el usuario pueda editar correctamente su información de contacto. |
 | **Precondiciones** | El usuario debe haber iniciado sesión.                                       |
 | **Pasos**          | 1. Ir a la sección de perfil.<br>2. Modificar el número de teléfono.<br>3. Guardar cambios.  |
-| **Datos de entrada** | Categoría: Avanzado<br>Ubicación: Rosario<br>Contacto: +5493411234567      |
+| **Datos de entrada** | Ubicación: Rosario<br>Contacto: +5493411234567      |
 | **Resultado esperado** | Los cambios deben guardarse correctamente y mantenerse al volver a abrir el perfil.      |
 | **Resultado real** | ✅ Edición guardada y persistente - 2025-05-29                               |
 | **Automatizado**   | Sí (Appium)                                                                  |
