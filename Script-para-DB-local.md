@@ -58,7 +58,7 @@ VALUES('PENDING'), ('PAID'), ('PREPARING'), ('SENT'), ('RECEIVED');
 INSERT INTO books_role
 (name, description)
 VALUES
-('Usuario', 'Usuario registrado a traves del sitio Libroteka'),
+('Cliente', 'Usuario registrado a traves del sitio Libroteka'),
 ('Admin', 'Admnistrador del sitio ');
 
 -- insertar usuarios superuser, admin y cliente:
@@ -73,7 +73,7 @@ VALUES
 	NULL),
 (NULL, 0, 0, '2025-05-08 23:25:00', 'user@libroteka.com', 'usuario', 'Usuario', 'Comun', '34567890',
 'pbkdf2_sha256$600000$SyfDxWQgGyUfzmUCF7Qg9c$sEHoIciEOx1D9Mp/CmlkwvEd69CRgUlxHDDolTlsjqg=', 1,
-(SELECT id FROM books_role WHERE name = 'Usuario'));
+(SELECT id FROM books_role WHERE name = 'Cliente'));
 
 -- Insert into Author table
 
