@@ -1,4 +1,4 @@
-## Accesibilidad
+## Accesibilidad Móvil
 La accesibilidad digital es un pilar fundamental en el desarrollo de aplicaciones inclusivas, permitiendo que personas con distintas capacidades puedan interactuar con la tecnología de forma autónoma y efectiva. En Libroteka, nos comprometimos desde el inicio del desarrollo móvil a garantizar una experiencia accesible para todos los usuarios.
 
 Con ese objetivo, se realizó una evaluación utilizando la herramienta Accessibility Scanner de Google, la cual permite identificar automáticamente aspectos de la interfaz que pueden representar barreras de accesibilidad. Esta herramienta analizó nuestras pantallas y reportó recomendaciones en aspectos como:
@@ -17,3 +17,10 @@ Estas acciones permiten que la aplicación Libroteka no solo cumpla con criterio
 
 ### Link reporte Accesibilidad Móvil: 
 [Documentacion.Accesibilidad.-.Libroteka.pdf](https://github.com/user-attachments/files/20490191/Documentacion.Accesibilidad.-.Libroteka.pdf)
+
+---
+
+## Accesibilidad Web
+
+
+### Link reporte Accesibilidad Web:
