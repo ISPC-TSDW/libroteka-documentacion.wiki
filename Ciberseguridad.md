@@ -15,9 +15,14 @@ Se implementó autenticación basada en **JSON Web Tokens (JWT)** para garantiza
 - Los formularios de login y registro tienen **validaciones en cliente y servidor**.
 
 ## 3. Políticas de Contraseña
-- Longitud mínima de 12 caracteres.
-- Inclusión de mayúsculas y minúsculas.
-- Inclusión de caracteres especiales y números.
+La política de contraseñas es un componente esencial para la seguridad de nuestra aplicación móvil, ya que protege el acceso no autorizado a la información sensible y mitiga riesgos de ataques comunes, como el phishing y los ataques con contraseñas. Algunas de las políticas establecidas incluyen:
+
+Longitud mínima: Las contraseñas deben tener al menos 12 caracteres.
+- Composición: Deben incluir letras mayúsculas, minúsculas, números y caracteres especiales.
+- Autenticación con JWT: Requiere un token JWT válido para acceder a los recursos de la aplicación.
+- Evitar Contraseñas Predecibles: Se prohíbe el uso de contraseñas comunes o fáciles de adivinar, como "123456", "password" o variaciones similares. Se recomienda el uso de contraseñas generadas aleatoriamente.
+- No deben anotarse las credenciales en documentos ni en cualquier otro tipo de soporte.
+- Renovación Periódica: Las contraseñas deben renovarse cada 90 días como máximo. Esta práctica minimiza el riesgo de acceso no autorizado prolongado en caso de compromiso de credenciales.
 
 ## 4. Gestión de Permisos y Roles
 - **Administrador**: acceso total.
