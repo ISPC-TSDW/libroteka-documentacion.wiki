@@ -21,6 +21,20 @@ Estas acciones permiten que la aplicación Libroteka no solo cumpla con criterio
 ---
 
 ## Accesibilidad Web
+La accesibilidad web es un aspecto esencial para garantizar que todas las personas, incluidas aquellas con discapacidades visuales, motrices o cognitivas, puedan navegar e interactuar con los contenidos digitales de forma autónoma, segura y eficiente. En el desarrollo de la versión web de Libroteka, se aplicaron principios del diseño universal y buenas prácticas de accesibilidad siguiendo las pautas WCAG 2.1 (Web Content Accessibility Guidelines).
 
+Durante la construcción de la SPA (Single Page Application) con Angular, se prestó especial atención a los siguientes aspectos clave:
+
+- Contrastes adecuados entre texto y fondo para asegurar la legibilidad.
+
+- Textos alternativos (alt) en imágenes para describir el contenido visual a usuarios que no pueden verlo.
+
+- Mensajes de validación accesibles, brindando retroalimentación clara y comprensible en los formularios de registro, login y carga de productos.
+
+- Uso semántico del HTML, utilizando correctamente encabezados (h1 a h6), listas y elementos de formulario.
+
+Además, se realizaron tests de accesibilidad automatizados utilizando herramientas como Lighthouse y axe DevTools, que permitieron detectar y corregir errores comunes, como estructuras HTML incorrectas, elementos sin etiquetas descriptivas, y problemas de foco.
+
+Estas acciones buscan promover la inclusión digital, garantizando que la experiencia de navegación de Libroteka sea coherente y accesible para todos los usuarios, sin importar sus capacidades o el dispositivo que utilicen.
 
 ### Link reporte Accesibilidad Web:
