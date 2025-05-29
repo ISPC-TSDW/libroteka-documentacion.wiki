@@ -33,7 +33,7 @@ Durante la construcción de la SPA (Single Page Application) con Angular, se pre
 
 - Uso semántico del HTML, utilizando correctamente encabezados (h1 a h6), listas y elementos de formulario.
 
-Además, se realizaron tests de accesibilidad automatizados utilizando herramientas como Lighthouse y axe DevTools, que permitieron detectar y corregir errores comunes, como estructuras HTML incorrectas, elementos sin etiquetas descriptivas, y problemas de foco.
+Además, se realizaron tests de accesibilidad automatizados utilizando herramientas como Lighthouse, que permitieron detectar y corregir errores comunes, como estructuras HTML incorrectas, elementos sin etiquetas descriptivas, y problemas de foco.
 
 Estas acciones buscan promover la inclusión digital, garantizando que la experiencia de navegación de Libroteka sea coherente y accesible para todos los usuarios, sin importar sus capacidades o el dispositivo que utilicen.
 
