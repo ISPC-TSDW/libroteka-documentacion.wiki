@@ -114,7 +114,7 @@ https://github.com/user-attachments/assets/57ced92d-3e86-4525-b82f-563e032d9876
 |--------------------|------------------------------------------------------------------------------|
 | **ID**             | TC-FRONT-005                                                                 |
 | **Módulo**         | Carrito de Compras                                                           |
-| **Título**         | Verificar que se puede agregar un libro al carrito desde el catálogo         |
+| **Título**         | Verificar que se puede agregar un libro al carrito         |
 | **Precondiciones** | Estar logueado y navegando el catálogo                                       |
 | **Pasos**          | 1. Buscar un libro<br>2. Hacer clic en "Agregar al carrito"<br>3. Verificar actualización del ícono o lista del carrito |
 | **Datos de entrada** | `libro: El Hobbit`                                              |
