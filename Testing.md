@@ -154,6 +154,7 @@ Acá va foto o video.
 Acá va foto o video.
 
 
+https://docs.google.com/spreadsheets/d/1E4G3OJ_RB6PVW6svrJ6zW0_-0nRF44vCstItStSlack/edit?gid=304325#gid=304325
 ---
 
 ## Test Cases para App Móvil
