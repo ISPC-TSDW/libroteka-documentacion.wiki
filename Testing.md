@@ -66,7 +66,7 @@ https://github.com/user-attachments/assets/63e78675-6d27-4127-bb2b-3c0dbe62af0b
 | **Módulo**         | Formulario de Contacto                                                       |
 | **Título**         | Verificar que el formulario de contacto puede enviarse con datos válidos     |
 | **Precondiciones** | Estar en la sección "Contacto"                                               |
-| **Pasos**          | 1. Completar el formulario con nombre, correo, teléfono y mensaje<br>2. Enviar<br> |
+| **Pasos**          | 1. Completar el formulario con nombre, correo, teléfono y mensaje<br>2. Hacer clic en "Enviar"<br> |
 | **Datos de entrada** | `nombre: Juan`, `email: juan@gmail.com`, `mensaje: Consulta por libros de ciencia` |
 | **Resultado esperado** | Aparece mensaje: "Tu consulta fue enviada con éxito"                     |
 | **Resultado real** | ✅ Mensaje de confirmación mostrado (07/05/2025)                             |
