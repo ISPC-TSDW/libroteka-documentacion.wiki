@@ -16,7 +16,7 @@ Con el objetivo de garantizar una experiencia fluida y libre de errores para los
 | **Título**         | Verificar que el usuario puede iniciar sesión correctamente                 |
 | **Precondiciones** | El usuario debe estar registrado en el sistema                              |
 | **Pasos**          | 1. Navegar a la página de login<br>2. Ingresar email y contraseña válidos<br>3. Hacer clic en "ACCEDER"     |
-| **Datos de entrada** | `email: admin1@admin.com`<br>`contraseña: Superusuario123!`               |
+| **Datos de entrada** | `email: admin1@admin.com`<br>`contraseña: Superusuario12!`               |
 | **Resultado esperado** | El sistema redirige al usuario al dashboard con sesión iniciada         |
 | **Resultado real** | ✅ Como se esperaba (última ejecución: 07/05/2025)                         |
 | **Automatizado**   | Sí (Selenium)                                                               |
@@ -41,7 +41,7 @@ https://github.com/user-attachments/assets/4cb46876-c218-4ce0-9d5c-de33f53c9f40
 | **Título**         | Verificar que un nuevo usuario puede registrarse correctamente              |
 | **Precondiciones** | No estar logueado. No usar un correo ya registrado                          |
 | **Pasos**          | 1. Navegar a la página de registro<br>2. Completar el formulario con datos válidos<br>3. Hacer clic en "Registrarse"     |
-| **Datos de entrada** | `nombre: Ana`, `apellido: Torres`, `email: ana@gmail.com`, `contraseña: Ana2025!`               |
+| **Datos de entrada** | `nombre: Ana`, `apellido: Torres`, `email: ana@gmail.com`, `contraseña: Anatorres26!`               |
 | **Resultado esperado** | Mensaje de error para que el usuario revise los datos ingresados.        |
 | **Resultado real** | ✅ Como se esperaba (última ejecución: 07/05/2025)                          |
 | **Automatizado**   | Sí (Selenium)                                                               |
@@ -170,7 +170,7 @@ Acá va foto o video.
 | **Título**         | Verificar que un nuevo usuario pueda registrarse correctamente.              |
 | **Precondiciones** | La app debe estar instalada y en la pantalla de inicio.                      |
 | **Pasos**          | 1. Abrir la aplicación.<br>2. Tocar el botón "Registrarse".<br>3. Ingresar nombre, apellido, dni, email y contraseña.<br>4. Confirmar el registro.<br>5. Verificar redirección a la pantalla principal.                         |
-| **Datos de entrada** | Nombre: Juan<br>Apellido: Pérez<br>Dni: 32587498<br>Email: juanperez@gmail.com<br>Contraseña: Password912*                                             |
+| **Datos de entrada** | Nombre: Juan<br>Apellido: Pérez<br>Dni: 32587498<br>Email: juanperez@gmail.com<br>Contraseña: Juanperez12*                                             |
 | **Resultado esperado** | El usuario debe registrarse correctamente.                               |
 | **Resultado real** | ✅ Registro exitoso - 2025-05-27                                             |
 | **Automatizado**   | Sí (Appium)                                                                   |
@@ -194,7 +194,7 @@ Acá va foto o video.
 | **Título**         | Validar que un usuario existente pueda iniciar sesión correctamente.         |
 | **Precondiciones** | El usuario debe estar registrado previamente.                                |
 | **Pasos**          | 1. Abrir la aplicación.<br>2. Ingresar email y contraseña válidos.<br>3. Tocar el botón "Iniciar sesión".                                                           |
-| **Datos de entrada** | Email: juanperez@gmail.com<br>Contraseña: Password912*                  |
+| **Datos de entrada** | Email: juanperez@gmail.com<br>Contraseña: Juanperez12*                  |
 | **Resultado esperado** | El usuario accede correctamente a su cuenta.                             |
 | **Resultado real** | ✅ Inicio de sesión exitoso - 2025-05-27                                     |
 | **Automatizado**   | Sí (Appium)                                                                  |
@@ -217,7 +217,7 @@ Acá va foto o video.
 | **Título**         | Verificar que el usuario pueda editar correctamente su información de contacto. |
 | **Precondiciones** | El usuario debe haber iniciado sesión.                                       |
 | **Pasos**          | 1. Ir a la sección de perfil.<br>2. Modificar el número de teléfono.<br>3. Guardar cambios.  |
-| **Datos de entrada** | Ubicación: Rosario<br>Contacto: +5493411234567      |
+| **Datos de entrada** | Ubicación: Rosario<br>Contacto: +5493411234567                             |
 | **Resultado esperado** | Los cambios deben guardarse correctamente y mantenerse al volver a abrir el perfil.      |
 | **Resultado real** | ✅ Edición guardada y persistente - 2025-05-29                               |
 | **Automatizado**   | Sí (Appium)                                                                  |
@@ -238,7 +238,7 @@ Acá va foto o video.
 | **ID**             | TC-FRONT-010                                                                 |
 | **Módulo**         | Interfaz de usuario                                                          |
 | **Título**         | Validar que la navegación entre pantallas funciona correctamente.            |
-| **Precondiciones** | El usuario debe haber iniciado sesión.                                          |
+| **Precondiciones** | El usuario debe haber iniciado sesión.                                       |
 | **Pasos**          | 1. Iniciar sesión.<br>2. Navegar por Inicio, Catálogo, Perfil.<br>3. Regresar a pantalla principal.                                                           |
 | **Datos de entrada** | No aplica                                                                   |
 | **Resultado esperado** | Todas las pantallas deben abrirse correctamente y mostrar su contenido.   |
