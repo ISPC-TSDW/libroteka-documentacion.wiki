@@ -108,31 +108,6 @@ https://github.com/user-attachments/assets/57ced92d-3e86-4525-b82f-563e032d9876
 ---
 
 
-## ❌ Test Case: Búsqueda sin Resultados
-
-| Campo              | Descripción                                                                  |
-|--------------------|------------------------------------------------------------------------------|
-| **ID**             | TC-FRONT-005                                                                 |
-| **Módulo**         | Buscador de Libros                                                           |
-| **Título**         | Verificar comportamiento cuando no hay libros que coincidan                  |
-| **Precondiciones** | Usuario en la página principal                                               |
-| **Pasos**          | 1. Ingresar un libro inventado<br>2. Presionar buscar                        |
-| **Datos de entrada** | `texto: LibroInexistente1234`                                              |
-| **Resultado esperado** | Mensaje "No se encontraron resultados"                                   |
-| **Resultado real** | ✅ Mensaje correctamente mostrado (09/05/2025)                               |
-| **Automatizado**   | Sí (Selenium)                                                                |
-| **Notas**          | -              |
-
-
-### 🖼️ Evidencias
-
-
-Acá va foto o video.
-
-
----
-
-
 ## ✅ Test Case: Agregar Libro al Carrito
 
 | Campo              | Descripción                                                                 |
@@ -154,7 +129,7 @@ Acá va foto o video.
 Acá va foto o video.
 
 
-https://docs.google.com/spreadsheets/d/1E4G3OJ_RB6PVW6svrJ6zW0_-0nRF44vCstItStSlack/edit?gid=304325#gid=304325
+### https://docs.google.com/spreadsheets/d/1E4G3OJ_RB6PVW6svrJ6zW0_-0nRF44vCstItStSlack/edit?gid=304325#gid=304325
 ---
 
 ## Test Cases para App Móvil
