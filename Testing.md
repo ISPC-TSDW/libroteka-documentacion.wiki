@@ -114,10 +114,10 @@ https://github.com/user-attachments/assets/57ced92d-3e86-4525-b82f-563e032d9876
 |--------------------|------------------------------------------------------------------------------|
 | **ID**             | TC-FRONT-005                                                                 |
 | **Módulo**         | Carrito de Compras                                                           |
-| **Título**         | Verificar que se puede agregar un libro al carrito         |
+| **Título**         | Verificar que se puede agregar un libro al carrito                           |
 | **Precondiciones** | Estar logueado y navegando el catálogo                                       |
 | **Pasos**          | 1. Buscar un libro<br>2. Hacer clic en "Agregar al carrito"<br>3. Verificar actualización del ícono o lista del carrito |
-| **Datos de entrada** | `libro: El Hobbit`                                              |
+| **Datos de entrada** | `libro: El Hobbit`                                                         |
 | **Resultado esperado** | El carrito muestra el libro agregado correctamente                       |
 | **Resultado real** | ✅ Libro agregado y visible en el carrito (30/05/2025)                       |
 | **Automatizado**   | Sí (Selenium)                                                                |
@@ -144,7 +144,7 @@ Acá va foto o video.
 | **ID**             | TC-FRONT-007                                                                 |
 | **Módulo**         | Registro                                                                     |
 | **Título**         | Verificar que un nuevo usuario pueda registrarse correctamente.              |
-| **Precondiciones** | La app debe estar instalada y en la pantalla de inicio.                      |
+| **Precondiciones** | La app debe estar instalada.                      |
 | **Pasos**          | 1. Abrir la aplicación.<br>2. Tocar el botón "Registrarse".<br>3. Ingresar nombre, apellido, dni, email y contraseña.<br>4. Confirmar el registro.<br>5. Verificar redirección a la pantalla principal.                         |
 | **Datos de entrada** | Nombre: Juan<br>Apellido: Pérez<br>Dni: 32587498<br>Email: juanperez@gmail.com<br>Contraseña: Juanperez12*                                             |
 | **Resultado esperado** | El usuario debe registrarse correctamente.                               |
@@ -170,7 +170,7 @@ Acá va foto o video.
 | **Título**         | Validar que un usuario existente pueda iniciar sesión correctamente.         |
 | **Precondiciones** | El usuario debe estar registrado previamente.                                |
 | **Pasos**          | 1. Abrir la aplicación.<br>2. Ingresar email y contraseña válidos.<br>3. Tocar el botón "Iniciar sesión".                                                           |
-| **Datos de entrada** | Email: juanperez@gmail.com<br>Contraseña: Juanperez12*                  |
+| **Datos de entrada** | Email: juanperez@gmail.com<br>Contraseña: Juanperez12*                     |
 | **Resultado esperado** | El usuario accede correctamente a su cuenta.                             |
 | **Resultado real** | ✅ Inicio de sesión exitoso - 2025-05-29                                     |
 | **Automatizado**   | Sí (Appium)                                                                  |
@@ -232,18 +232,18 @@ Acá va foto o video.
 
 ## ✅ Test Case: Redirección a la web
 
-| Campo              | Descripción                                                                 |
+| Campo              | Descripción                                                                  |
 |--------------------|------------------------------------------------------------------------------|
-| **ID**             | TC-FRONT-011                                                                                      |
-| **Módulo**         | Funcionalidad externa                                                                             |
-| **Título**         | Validar que el botón 'Comprar en la web' abre correctamente el navegador.                         |
-| **Precondiciones** | El usuario debe haber iniciado sesión.                                                               |
+| **ID**             | TC-FRONT-011                                                                 |
+| **Módulo**         | Funcionalidad externa                                                        |
+| **Título**         | Validar que el botón 'Comprar en la web' abre correctamente el navegador.    |
+| **Precondiciones** | El usuario debe haber iniciado sesión.                                       |
 | **Pasos**          | 1. Ir a la sección con el botón.<br>2. Tocar 'Comprar en la web'.<br>3. Verificar apertura del navegador.                                                           |
-| **Datos de entrada** | No aplica                                                                                       |
-| **Resultado esperado** | El navegador se abre con la URL correcta.                                                     |
-| **Resultado real** | ✅ Navegador redirige correctamente - 2025-05-31                                                  |
-| **Automatizado**   | Sí (Appium)                                                                                       |
-| **Notas**          | Redirección a https://libroteka-frontend-prod.onrender.com/ funcionando correctamente.            |
+| **Datos de entrada** | No aplica                                                                  |
+| **Resultado esperado** | El navegador se abre con la URL correcta.                                |
+| **Resultado real** | ✅ Navegador redirige correctamente - 2025-05-31                             |
+| **Automatizado**   | Sí (Appium)                                                                  |
+| **Notas**          | Redirección a https://libroteka-frontend-prod.onrender.com/ funcionando correctamente. |
 
 
 ### 🖼️ Evidencia
