@@ -34,7 +34,7 @@ Solo el personal autorizado (por ejemplo, usuarios con rol de administrador) tie
 ## 3. Políticas de Contraseña
 La política de contraseñas es un componente esencial para la seguridad de nuestra aplicación móvil, ya que protege el acceso no autorizado a la información sensible y mitiga riesgos de ataques comunes, como el phishing y los ataques con contraseñas. Algunas de las políticas establecidas incluyen:
 
-Longitud mínima: Las contraseñas deben tener al menos 12 caracteres.
+- Longitud mínima: Las contraseñas deben tener al menos 12 caracteres.
 - Composición: Deben incluir letras mayúsculas, minúsculas, números y caracteres especiales.
 - Autenticación con JWT: Requiere un token JWT válido para acceder a los recursos de la aplicación.
 - Evitar Contraseñas Predecibles: Se prohíbe el uso de contraseñas comunes o fáciles de adivinar, como "123456", "password" o variaciones similares. Se recomienda el uso de contraseñas generadas aleatoriamente.
