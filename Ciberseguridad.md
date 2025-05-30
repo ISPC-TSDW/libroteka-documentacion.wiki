@@ -11,8 +11,17 @@ Se implementó autenticación basada en **JSON Web Tokens (JWT)** para garantiza
 - La autenticación se gestiona sin almacenar sesiones en el servidor, favoreciendo escalabilidad y eficiencia.
 
 ## 2. Protección de Datos y Privacidad
-- Se utiliza **HTTPS obligatorio** en todos los entornos.
-- Los formularios de login y registro tienen **validaciones en cliente y servidor**.
+La protección de los datos personales de los usuarios es una prioridad fundamental en Libroteka. Por ello, se han adoptado múltiples medidas técnicas y organizativas para asegurar que toda la información recopilada, procesada y almacenada se gestione bajo estrictos estándares de privacidad y seguridad.
+
+✔ Cifrado de datos en tránsito:
+Toda la comunicación entre cliente y servidor se realiza exclusivamente mediante HTTPS, lo que garantiza el cifrado de extremo a extremo y evita la interceptación de datos sensibles por terceros. Esto aplica tanto para la versión web como para la aplicación móvil.
+
+✔ Validaciones en formularios:
+Los formularios de registro, login y edición de perfil cuentan con validaciones tanto del lado del cliente como del servidor para asegurar que los datos enviados sean correctos, seguros y no contengan intentos de inyección de código malicioso.
+
+* Se validan tipos de datos (email, texto, contraseñas).
+* Se establecen límites de longitud (minLength, maxLength) y formatos permitidos.
+* Se impide el envío de datos incompletos o mal formateados.
 
 ## 3. Políticas de Contraseña
 La política de contraseñas es un componente esencial para la seguridad de nuestra aplicación móvil, ya que protege el acceso no autorizado a la información sensible y mitiga riesgos de ataques comunes, como el phishing y los ataques con contraseñas. Algunas de las políticas establecidas incluyen:
