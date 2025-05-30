@@ -10,6 +10,7 @@ Se implementó autenticación basada en **JSON Web Tokens (JWT)** para garantiza
 - El backend valida los tokens en cada solicitud. Si el token expiró o fue manipulado, la sesión es rechazada automáticamente.
 - La autenticación se gestiona sin almacenar sesiones en el servidor, favoreciendo escalabilidad y eficiencia.
 
+
 ## 2. Protección de Datos y Privacidad
 La protección de los datos personales de los usuarios es una prioridad fundamental en Libroteka. Por ello, se han adoptado múltiples medidas técnicas y organizativas para asegurar que toda la información recopilada, procesada y almacenada se gestione bajo estrictos estándares de privacidad y seguridad.
 
@@ -23,6 +24,13 @@ Los formularios de registro, login y edición de perfil cuentan con validaciones
 * Se establecen límites de longitud (minLength, maxLength) y formatos permitidos.
 * Se impide el envío de datos incompletos o mal formateados.
 
+✔ Minimización y propósito del uso de datos:
+La aplicación solo solicita y almacena los datos estrictamente necesarios para el funcionamiento del sistema (nombre, correo electrónico, contraseña cifrada). No se recolectan datos innecesarios ni se utilizan con fines no consentidos.
+
+✔ Confidencialidad en el tratamiento de información:
+Solo el personal autorizado (por ejemplo, usuarios con rol de administrador) tiene acceso a ciertos datos del sistema, y dicho acceso está controlado por mecanismos de autenticación y autorización basados en roles (RBAC).
+
+
 ## 3. Políticas de Contraseña
 La política de contraseñas es un componente esencial para la seguridad de nuestra aplicación móvil, ya que protege el acceso no autorizado a la información sensible y mitiga riesgos de ataques comunes, como el phishing y los ataques con contraseñas. Algunas de las políticas establecidas incluyen:
 
@@ -33,14 +41,17 @@ Longitud mínima: Las contraseñas deben tener al menos 12 caracteres.
 - No deben anotarse las credenciales en documentos ni en cualquier otro tipo de soporte.
 - Renovación Periódica: Las contraseñas deben renovarse cada 90 días como máximo. Esta práctica minimiza el riesgo de acceso no autorizado prolongado en caso de compromiso de credenciales.
 
+
 ## 4. Gestión de Permisos y Roles
 - **Administrador**: acceso total.
 - **Usuario estándar**: acceso restringido.
+
 
 ## 5. Prevención de Vulnerabilidades Web
 - Protección contra **XSS**, **CSRF**, **inyección SQL**.
 - Uso de `HttpOnly`, `Secure` en cookies.
 - Cabeceras de seguridad HTTP activas.
+
 
 ## 6. Manejo Seguro de Tokens en Android
 - Uso de Secure Storage.
