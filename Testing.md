@@ -141,7 +141,7 @@ Acá va foto o video.
 
 | Campo              | Descripción                                                                 |
 |--------------------|------------------------------------------------------------------------------|
-| **ID**             | TC-FRONT-007                                                                 |
+| **ID**             | TC-FRONT-006                                                                 |
 | **Módulo**         | Registro                                                                     |
 | **Título**         | Verificar que un nuevo usuario pueda registrarse correctamente.              |
 | **Precondiciones** | La app debe estar instalada.                      |
@@ -165,7 +165,7 @@ Acá va foto o video.
 
 | Campo              | Descripción                                                                 |
 |--------------------|------------------------------------------------------------------------------|
-| **ID**             | TC-FRONT-008                                                                 |
+| **ID**             | TC-FRONT-007                                                                 |
 | **Módulo**         | Login                                                                        |
 | **Título**         | Validar que un usuario existente pueda iniciar sesión correctamente.         |
 | **Precondiciones** | El usuario debe estar registrado previamente.                                |
@@ -188,7 +188,7 @@ Acá va foto o video.
 
 | Campo              | Descripción                                                                 |
 |--------------------|------------------------------------------------------------------------------|
-| **ID**             | TC-FRONT-009                                                                 |
+| **ID**             | TC-FRONT-008                                                                 |
 | **Módulo**         | Perfil de Usuario                                                            |
 | **Título**         | Verificar que el usuario pueda editar correctamente su información de contacto. |
 | **Precondiciones** | El usuario debe haber iniciado sesión.                                       |
@@ -211,7 +211,7 @@ Acá va foto o video.
 
 | Campo              | Descripción                                                                 |
 |--------------------|------------------------------------------------------------------------------|
-| **ID**             | TC-FRONT-010                                                                 |
+| **ID**             | TC-FRONT-009                                                                 |
 | **Módulo**         | Interfaz de usuario                                                          |
 | **Título**         | Validar que la navegación entre pantallas funciona correctamente.            |
 | **Precondiciones** | El usuario debe haber iniciado sesión.                                       |
@@ -234,7 +234,7 @@ Acá va foto o video.
 
 | Campo              | Descripción                                                                  |
 |--------------------|------------------------------------------------------------------------------|
-| **ID**             | TC-FRONT-011                                                                 |
+| **ID**             | TC-FRONT-010                                                                 |
 | **Módulo**         | Funcionalidad externa                                                        |
 | **Título**         | Validar que el botón 'Comprar en la web' abre correctamente el navegador.    |
 | **Precondiciones** | El usuario debe haber iniciado sesión.                                       |
