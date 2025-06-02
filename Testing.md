@@ -183,7 +183,10 @@ Acá va foto o video.
 
 --- 
 
-https://github.com/user-attachments/assets/f3c2b9ac-3108-42b8-914f-1ba3118b448a
+https://github.com/user-attachments/assets/6e7d61a2-ab66-4f5c-8e6c-bf39f607d15e
+
+
+
 
 
 
