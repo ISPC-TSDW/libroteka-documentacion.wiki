@@ -43,20 +43,34 @@ La política de contraseñas es un componente esencial para la seguridad de nues
 
 
 ## 4. Gestión de Permisos y Roles
-- **Administrador**: acceso total.
-- **Usuario estándar**: acceso restringido.
+Para garantizar un uso seguro y ordenado de la aplicación, Libroteka implementa un sistema de roles que define qué acciones puede realizar cada tipo de usuario dentro de la plataforma. Esta gestión de permisos permite proteger áreas sensibles y mantener el control sobre las funcionalidades disponibles.
+
+- **Administrador**: Los usuarios con rol de administrador tienen acceso completo al sistema. Pueden gestionar el catálogo de libros (crear, editar y eliminar), visualizar estadísticas generales, moderar contenido y demás. Este perfil está reservado para el personal responsable de mantener y supervisar el funcionamiento de la aplicación.
+
+- **Usuario estándar**: El usuario común tiene acceso limitado a las funcionalidades. Puede registrarse, iniciar sesión, navegar por el catálogo de libros, filtrar y buscar títulos, agregar libros al carrito y realizar compras. También puede gestionar su perfil personal y ver sus compras anteriores. No puede modificar datos de otros usuarios ni administrar el sistema.
+
+Este modelo de acceso basado en roles ayuda a proteger los recursos del sistema, evitar errores involuntarios y cumplir con principios de seguridad como el menor privilegio, donde cada usuario accede solo a lo necesario según su función.
+
+
 
 
 ## 5. Prevención de Vulnerabilidades Web
-- Protección contra **XSS**, **CSRF**, **inyección SQL**.
-- Uso de `HttpOnly`, `Secure` en cookies.
-- Cabeceras de seguridad HTTP activas.
+Para garantizar una experiencia segura en Libroteka, se aplicaron medidas de protección que ayudan a evitar ataques comunes que suelen afectar a los sitios web. Estas acciones buscan proteger tanto la información del usuario como la estabilidad del sistema.
+- Protección contra Inyección SQL:
+El backend evita la ejecución directa de consultas SQL escritas manualmente. Esto garantiza que los parámetros ingresados por el usuario sean escapados y tratados correctamente antes de llegar a la base de datos, previniendo inyecciones SQL.
+
+- Uso de Cookies Seguras (HttpOnly y Secure):
+Las cookies utilizadas para sesiones, almacenamiento de tokens o información sensible están configuradas con atributos clave, como por ejemplo, HttpOnly (evita el acceso a las cookies desde scripts del lado del cliente), Secure (garantiza que las cookies sólo se transmitan por conexiones HTTPS cifradas).
+
+- Cabeceras HTTP de Seguridad: El servidor está configurado para incluir una serie de cabeceras HTTP que refuerzan la seguridad del navegador y la aplicación.
 
 
 ## 6. Manejo Seguro de Tokens en Android
-- Uso de Secure Storage.
-- Manejo centralizado de tokens en Retrofit.
-- Mensajes de error detallados ante fallas de autenticación.
+En la aplicación móvil de Libroteka, la seguridad de las sesiones de los usuarios es una prioridad. Por eso, se utilizan tokens de autenticación (JWT) que permiten validar la identidad de cada persona de forma segura durante el uso de la app.
+
+- Almacenamiento seguro: Los tokens se guardan en un espacio protegido del dispositivo para evitar que otras aplicaciones o usuarios no autorizados accedan a ellos.
+- Transmisión segura: Cada vez que la app se comunica con el servidor (por ejemplo, para comprar un libro o editar datos), se envía el token de manera segura, asegurando que el usuario esté correctamente identificado.
+- Gestión automática de errores: Si el token no es válido o expiró, la app avisa al usuario con un mensaje claro y lo redirige al login si es necesario. Esto mejora la experiencia sin comprometer la seguridad.
 
 ---
 
