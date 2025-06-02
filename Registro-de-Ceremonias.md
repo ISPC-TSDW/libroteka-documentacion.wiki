@@ -84,8 +84,8 @@ Requerimientos del Sprint 1: Durante este sprint nos enfocamos en el desarrollo 
 ## Scrum Planning - Inicio 15/05/2025 - Cierre 04/06/2025 🗓️
 Requerimientos del Sprint 2: Durante este sprint, el enfoque principal se centró en avanzar con la aplicación móvil del proyecto Libroteka, según los requerimientos establecidos en el módulo de Programador de Aplicaciones Móviles. Se priorizaron mejoras clave relacionadas con la funcionalidad, seguridad, testing y experiencia de usuario.
 * Pantalla de Activity inicial: presentación con login, y navegabilidad entre todas las activitys.
-* CRUD funcional con persistencia de datos
-* Revisar enunciado del Módulo de Programador de Aplicaciones Móviles
+* CRUD funcional con persistencia de datos.
+* Revisar enunciado del Módulo de Programador de Aplicaciones Móviles.
 * Agregar un botón para que lo redireccione a la aplicación web/Web institucional.
 * Realizar al menos tres casos de Testing para la aplicación Web y otros 3 para la App Móvil.
 * Especificar en la sección de la Wiki, en algún punto la seguridad aplicada tanto en la aplicación Web como en la App Móvil.
@@ -95,13 +95,18 @@ Requerimientos del Sprint 2: Durante este sprint, el enfoque principal se centr�
 * Se asignaron las tareas a los integrantes del equipo.
 
 ## Daily 22/5:
-* Se solucionaron problemas para levantar la app local
+* Se solucionaron problemas para levantar la app local.
 * Se comenzó con la redacción de los casos de prueba funcionales para App Móvil con Appium.
 * Se acordó el diseño del botón que redirige a la versión web.
 
 ## Daily 28/05:
-* Se integraron los primeros test funcionales con Appiumen en la App Móvil.
+* Se integraron los primeros test funcionales con Appium en la App Móvil.
 * Se avanzó con la documentación de seguridad para ambas versiones (Web y Móvil).
+
+## Daily 30/05:
+* Se revisaron las funcionalidades terminadas en la app móvil.
+* Se verificó la navegabilidad completa entre Activities.
+* Se termina de redactar el plan de seguridad.
 
 
 ## Review
