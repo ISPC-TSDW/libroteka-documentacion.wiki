@@ -38,3 +38,6 @@ Además, se realizaron tests de accesibilidad automatizados utilizando herramien
 Estas acciones buscan promover la inclusión digital, garantizando que la experiencia de navegación de Libroteka sea coherente y accesible para todos los usuarios, sin importar sus capacidades o el dispositivo que utilicen.
 
 ### Link reporte Accesibilidad Web:
+[Accesibilidad Web Libroteka.pdf](https://github.com/user-attachments/files/20551910/Accesibilidad.Web.Libroteka.pdf)
+
+
