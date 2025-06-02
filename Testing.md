@@ -158,7 +158,7 @@ Acá va foto o video.
 Acá va foto o video.
 
 
----
+---https://drive.google.com/file/d/1TRofUsyF3qkcrzwqs9u9rbZ-PJumi1mr/view?usp=sharing
 
 
 ## ✅ Test Case: Inicio de Sesión App Móvil
@@ -181,7 +181,11 @@ Acá va foto o video.
 
 Acá va foto o video.
 
----
+--- 
+
+https://github.com/user-attachments/assets/f3c2b9ac-3108-42b8-914f-1ba3118b448a
+
+
 
 
 ## ✅ Test Case: Edición de Perfil
@@ -227,7 +231,7 @@ Acá va foto o video.
 
 Acá va foto o video.
 
----
+---https://drive.google.com/file/d/1ZqVCVTNL-oX2zfzN0k7kP4B_k3IIo_UV/view?usp=sharing
 
 
 ## ✅ Test Case: Redirección a la web
