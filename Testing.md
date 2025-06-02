@@ -103,7 +103,9 @@ https://github.com/user-attachments/assets/57ced92d-3e86-4525-b82f-563e032d9876
 Acá va foto o video.
 
 
-### https://docs.google.com/spreadsheets/d/1E4G3OJ_RB6PVW6svrJ6zW0_-0nRF44vCstItStSlack/edit?gid=304325#gid=304325
+### Plantilla Test
+https://docs.google.com/spreadsheets/d/1E4G3OJ_RB6PVW6svrJ6zW0_-0nRF44vCstItStSlack/edit?gid=304325#gid=304325
+
 ---
 
 ## Test Cases para App Móvil
@@ -129,10 +131,11 @@ Acá va foto o video.
 
 ### 🖼️ Evidencia
 
-Acá va foto o video.
+
+https://drive.google.com/file/d/1TRofUsyF3qkcrzwqs9u9rbZ-PJumi1mr/view?usp=sharing
 
 
----https://drive.google.com/file/d/1TRofUsyF3qkcrzwqs9u9rbZ-PJumi1mr/view?usp=sharing
+---
 
 
 ## ✅ Test Case: Inicio de Sesión App Móvil
@@ -153,39 +156,11 @@ Acá va foto o video.
 
 ### 🖼️ Evidencia
 
-Acá va foto o video.
-
---- 
 
 https://github.com/user-attachments/assets/6e7d61a2-ab66-4f5c-8e6c-bf39f607d15e
 
 
-
-
-
-
-
-## ✅ Test Case: Edición de Perfil
-
-| Campo              | Descripción                                                                 |
-|--------------------|------------------------------------------------------------------------------|
-| **ID**             | TC-FRONT-008                                                                 |
-| **Módulo**         | Perfil de Usuario                                                            |
-| **Título**         | Verificar que el usuario pueda editar correctamente su información de contacto. |
-| **Precondiciones** | El usuario debe haber iniciado sesión.                                       |
-| **Pasos**          | 1. Ir a la sección de perfil.<br>2. Modificar el número de teléfono.<br>3. Guardar cambios.  |
-| **Datos de entrada** | Ubicación: Rosario<br>Contacto: +5493411234567                             |
-| **Resultado esperado** | Los cambios deben guardarse correctamente y mantenerse al volver a abrir el perfil.      |
-| **Resultado real** | ✅ Edición guardada y persistente - 2025-05-30                               |
-| **Automatizado**   | Sí (Appium)                                                                  |
-| **Notas**          | Los datos se mantienen después de cerrar y reabrir sesión.                   |
-
-
-### 🖼️ Evidencia
-
-Acá va foto o video.
-
----
+--- 
 
 
 ## ✅ Test Case: Navegación entre pantallas
@@ -206,9 +181,11 @@ Acá va foto o video.
 
 ### 🖼️ Evidencia
 
-Acá va foto o video.
 
----https://drive.google.com/file/d/1ZqVCVTNL-oX2zfzN0k7kP4B_k3IIo_UV/view?usp=sharing
+https://drive.google.com/file/d/1ZqVCVTNL-oX2zfzN0k7kP4B_k3IIo_UV/view?usp=sharing
+
+
+---
 
 
 ## ✅ Test Case: Redirección a la web
