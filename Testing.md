@@ -110,7 +110,7 @@ https://docs.google.com/spreadsheets/d/1E4G3OJ_RB6PVW6svrJ6zW0_-0nRF44vCstItStSl
 
 ## Test Cases para App Móvil
 
-📱 Appium: para automatizar pruebas en la aplicación móvil, incluyendo registro, login, navegación entre pantallas, redirección hacia la versión web y validar el correcto funcionamiento del botón "Comprar en la web".
+📱 Appium: para automatizar pruebas en la aplicación móvil, incluyendo registro, login, navegación entre pantallas y redirección hacia la versión web.
 
 
 ## ✅ Test Case: Registro de Usuario App Móvil
