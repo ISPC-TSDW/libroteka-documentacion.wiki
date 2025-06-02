@@ -61,7 +61,7 @@ https://github.com/user-attachments/assets/63e78675-6d27-4127-bb2b-3c0dbe62af0b
 
 | Campo              | Descripción                                                                  |
 |--------------------|------------------------------------------------------------------------------|
-| **ID**             | TC-FRONT-004                                                                 |
+| **ID**             | TC-FRONT-003                                                                 |
 | **Módulo**         | Buscador de Libros                                                           |
 | **Título**         | Verificar que se pueden buscar libros por título o autor                     |
 | **Precondiciones** | Estar en la página principal o en la barra de búsqueda                       |
@@ -86,7 +86,7 @@ https://github.com/user-attachments/assets/57ced92d-3e86-4525-b82f-563e032d9876
 
 | Campo              | Descripción                                                                 |
 |--------------------|------------------------------------------------------------------------------|
-| **ID**             | TC-FRONT-005                                                                 |
+| **ID**             | TC-FRONT-004                                                                 |
 | **Módulo**         | Carrito de Compras                                                           |
 | **Título**         | Verificar que se puede agregar un libro al carrito                           |
 | **Precondiciones** | Estar logueado y navegando el catálogo                                       |
@@ -117,7 +117,7 @@ https://docs.google.com/spreadsheets/d/1E4G3OJ_RB6PVW6svrJ6zW0_-0nRF44vCstItStSl
 
 | Campo              | Descripción                                                                 |
 |--------------------|------------------------------------------------------------------------------|
-| **ID**             | TC-FRONT-006                                                                 |
+| **ID**             | TC-FRONT-005                                                                 |
 | **Módulo**         | Registro                                                                     |
 | **Título**         | Verificar que un nuevo usuario pueda registrarse correctamente.              |
 | **Precondiciones** | La app debe estar instalada.                      |
@@ -142,7 +142,7 @@ https://drive.google.com/file/d/1TRofUsyF3qkcrzwqs9u9rbZ-PJumi1mr/view?usp=shari
 
 | Campo              | Descripción                                                                 |
 |--------------------|------------------------------------------------------------------------------|
-| **ID**             | TC-FRONT-007                                                                 |
+| **ID**             | TC-FRONT-006                                                                 |
 | **Módulo**         | Login                                                                        |
 | **Título**         | Validar que un usuario existente pueda iniciar sesión correctamente.         |
 | **Precondiciones** | El usuario debe estar registrado previamente.                                |
@@ -167,7 +167,7 @@ https://github.com/user-attachments/assets/6e7d61a2-ab66-4f5c-8e6c-bf39f607d15e
 
 | Campo              | Descripción                                                                 |
 |--------------------|------------------------------------------------------------------------------|
-| **ID**             | TC-FRONT-009                                                                 |
+| **ID**             | TC-FRONT-007                                                                 |
 | **Módulo**         | Interfaz de usuario                                                          |
 | **Título**         | Validar que la navegación entre pantallas funciona correctamente.            |
 | **Precondiciones** | El usuario debe haber iniciado sesión.                                       |
@@ -192,7 +192,7 @@ https://drive.google.com/file/d/1ZqVCVTNL-oX2zfzN0k7kP4B_k3IIo_UV/view?usp=shari
 
 | Campo              | Descripción                                                                  |
 |--------------------|------------------------------------------------------------------------------|
-| **ID**             | TC-FRONT-010                                                                 |
+| **ID**             | TC-FRONT-008                                                                 |
 | **Módulo**         | Funcionalidad externa                                                        |
 | **Título**         | Validar que el botón 'Comprar en la web' abre correctamente el navegador.    |
 | **Precondiciones** | El usuario debe haber iniciado sesión.                                       |
