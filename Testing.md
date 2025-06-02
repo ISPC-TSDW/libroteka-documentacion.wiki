@@ -54,32 +54,6 @@ https://github.com/user-attachments/assets/4cb46876-c218-4ce0-9d5c-de33f53c9f40
 https://github.com/user-attachments/assets/63e78675-6d27-4127-bb2b-3c0dbe62af0b
 
 
-
----
-
-
-## ✅ Test Case: Envío Exitoso Formulario de Contacto
-
-| Campo              | Descripción                                                                  |
-|--------------------|------------------------------------------------------------------------------|
-| **ID**             | TC-FRONT-003                                                                 |
-| **Módulo**         | Formulario de Contacto                                                       |
-| **Título**         | Verificar que el formulario de contacto puede enviarse con datos válidos     |
-| **Precondiciones** | Estar en la sección "Contacto"                                               |
-| **Pasos**          | 1. Completar el formulario con nombre, correo, teléfono y mensaje<br>2. Hacer clic en "Enviar"<br> |
-| **Datos de entrada** | `nombre: Juan`, `email: juan@gmail.com`, `teléfono: 3415632475`, `mensaje: Mensaje generado automáticamente por Selenium` |
-| **Resultado esperado** | Aparece mensaje: "Tu consulta fue enviada con éxito"                     |
-| **Resultado real** | ✅ Mensaje de confirmación mostrado (07/05/2025)                             |
-| **Automatizado**   | Sí (Selenium)                                                                |
-| **Notas**          | Se valida mensaje de respuesta positiva tras el submit                       |
-
-
-### 🖼️ Evidencias
-
-
-https://github.com/user-attachments/assets/5a4c7c73-995b-4e94-abae-4eb9e2d9d29b
-
-
 ---
 
 
