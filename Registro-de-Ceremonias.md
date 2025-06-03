@@ -116,5 +116,5 @@ Requerimientos del Sprint 2: Durante este sprint, el enfoque principal se centr√
 
 ## Review
 
-## Retrospective
+## [Retrospective](https://miro.com/app/board/uXjVIw7KN0Q=/?utm_source=notification&utm_medium=email&utm_campaign=daily-updates&utm_content=view-board-cta&lid=9lbsesqjsr5i)
 
