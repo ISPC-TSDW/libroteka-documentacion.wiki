@@ -108,6 +108,11 @@ Requerimientos del Sprint 2: Durante este sprint, el enfoque principal se centr�
 * Se verificó la navegabilidad completa entre Activities.
 * Se termina de redactar el plan de seguridad.
 
+## Daily 01/06:
+* Se implementó SandBox Mercado Pago en la Web.
+* Se subieron a la Wiki los casos de testing desarrollados.
+* Se termina con la documentación del proyecto.
+
 
 ## Review
 
