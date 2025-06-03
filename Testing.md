@@ -120,14 +120,14 @@ https://docs.google.com/spreadsheets/d/1E4G3OJ_RB6PVW6svrJ6zW0_-0nRF44vCstItStSl
 |--------------------|------------------------------------------------------------------------------|
 | **ID**             | TC-FRONT-005                                                                 |
 | **Módulo**         | Registro                                                                     |
-| **Título**         | Verificar que un nuevo usuario pueda registrarse correctamente.              |
+| **Título**         | Verificar que el sistema NO permita el registro de un usuario que ingrese una contraseña incorrecta. |
 | **Precondiciones** | La app debe estar instalada.                      |
-| **Pasos**          | 1. Abrir la aplicación.<br>2. Tocar el botón "Registrarse".<br>3. Ingresar nombre, apellido, dni, email y contraseña.<br>4. Confirmar el registro.<br>5. Verificar redirección a la pantalla principal.                         |
-| **Datos de entrada** | Nombre: Juan<br>Apellido: Pérez<br>Dni: 32587498<br>Email: juanperez@gmail.com<br>Contraseña: Juanperez12*                                             |
-| **Resultado esperado** | El usuario debe registrarse correctamente.                               |
-| **Resultado real** | ✅ Registro exitoso - 2025-05-29                                             |
-| **Automatizado**   | Sí (Appium)                                                                   |
-| **Notas**          | Tiempo de respuesta aceptable. Validación de campos correcta.                 |
+| **Pasos**          | 1. Abrir la aplicación.<br>2. Tocar el botón "Registrarse".<br>3. Ingresar nombre, apellido, dni, email y contraseña.<br>4. Confirmar el registro.<br>                        |
+| **Datos de entrada** | Nombre: Juan<br>Apellido: Pérez<br>Dni: 32587498<br>Email: juanperez@gmail.com<br>Contraseña: juan123                                             |
+| **Resultado esperado** | El sistema debe mostrar un mensaje advirtiendo que la contraseña no cumple con las políticas establecidas. |
+| **Resultado real** | ✅ Mensaje exitoso - 2025-05-29                                             |
+| **Automatizado**   | Sí (Appium)                                                                  |
+| **Notas**          | -                                                                            |
 
 
 ### 🖼️ Evidencia
