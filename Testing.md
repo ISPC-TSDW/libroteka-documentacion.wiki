@@ -26,7 +26,7 @@ Con el objetivo de garantizar una experiencia fluida y libre de errores para los
 ### 🖼️ Evidencias
 
 
-https://github.com/user-attachments/assets/4cb46876-c218-4ce0-9d5c-de33f53c9f40
+https://github.com/user-attachments/assets/3e17bd94-21c7-419f-9007-3040eb815be8
 
 
 ---
@@ -91,7 +91,7 @@ https://github.com/user-attachments/assets/57ced92d-3e86-4525-b82f-563e032d9876
 | **Título**         | Verificar que se puede agregar un libro al carrito                           |
 | **Precondiciones** | Estar logueado y navegando el catálogo                                       |
 | **Pasos**          | 1. Buscar un libro<br>2. Hacer clic en "Agregar al carrito"<br>3. Verificar actualización del ícono o lista del carrito |
-| **Datos de entrada** | `libro: El Hobbit`                                                         |
+| **Datos de entrada** | `libro: Cien años de soledad`                                                         |
 | **Resultado esperado** | El carrito muestra el libro agregado correctamente                       |
 | **Resultado real** | ✅ Libro agregado y visible en el carrito (30/05/2025)                       |
 | **Automatizado**   | Sí (Selenium)                                                                |
@@ -100,7 +100,8 @@ https://github.com/user-attachments/assets/57ced92d-3e86-4525-b82f-563e032d9876
 
 ### 🖼️ Evidencias
 
-Acá va foto o video.
+
+https://github.com/user-attachments/assets/f6956982-d8ae-43be-bba7-747e803c1be0
 
 
 ### Plantilla Test
