@@ -113,6 +113,12 @@ Requerimientos del Sprint 2: Durante este sprint, el enfoque principal se centr√
 * Se subieron a la Wiki los casos de testing desarrollados.
 * Se termina con la documentaci√≥n del proyecto.
 
+## Daily 02/06:
+* Se realizo actualizaciones en las ordenes de compras (Historial de compras)
+* Se realizo actualizaciones en las activitys
+
+
+
 
 ## Review
 
