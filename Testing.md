@@ -186,31 +186,6 @@ https://github.com/user-attachments/assets/6e7d61a2-ab66-4f5c-8e6c-bf39f607d15e
 https://drive.google.com/file/d/1ZqVCVTNL-oX2zfzN0k7kP4B_k3IIo_UV/view?usp=sharing
 
 
----
-
-
-## ✅ Test Case: Redirección a la web
-
-| Campo              | Descripción                                                                  |
-|--------------------|------------------------------------------------------------------------------|
-| **ID**             | TC-FRONT-008                                                                 |
-| **Módulo**         | Funcionalidad externa                                                        |
-| **Título**         | Validar que el botón 'Comprar en la web' abre correctamente el navegador.    |
-| **Precondiciones** | El usuario debe haber iniciado sesión.                                       |
-| **Pasos**          | 1. Ir a la sección con el botón.<br>2. Tocar 'Comprar en la web'.<br>3. Verificar apertura del navegador.                                                           |
-| **Datos de entrada** | No aplica                                                                  |
-| **Resultado esperado** | El navegador se abre con la URL correcta.                                |
-| **Resultado real** | ✅ Navegador redirige correctamente - 2025-05-31                             |
-| **Automatizado**   | Sí (Appium)                                                                  |
-| **Notas**          | Redirección a https://libroteka-frontend-prod.onrender.com/ funcionando correctamente. |
-
-
-### 🖼️ Evidencia
-
-Acá va foto o video.
-
----
-
 
 ### Plantilla Test
 https://docs.google.com/spreadsheets/d/1pCihOjuuj-CeD9F9Iq77gSBAsr20_oAm79wgkbieTzA/edit?gid=1938825122#gid=1938825122
