@@ -47,32 +47,32 @@ Requerimientos del Sprint 1: Durante este sprint nos enfocamos en el desarrollo 
 * Modelo de Datos Actualizado: Se actualizó el DER, modelo relacional y script de la base de datos.
 * Creación de API REST: Endpoints para login y registro de usuarios con autenticación mediante JWT, endpoints para la gestión del carrito de compras y para manipular productos: alta, baja, modificación, lectura y listado.
 
-## Daily 25/4:
+## Daily 25/4 📝:
 * Se debatió sobre las mejoras o actualizaciones del website, nuevo formato mockup.
 * Se debatió sobre nuevas funcionalidades del website
 
-## Daily 27/4:
+## Daily 27/4 📝:
 * Se dialogó como realizar los testeos del website
 
-## Daily 30/4:
+## Daily 30/4 📝:
 * Se terminó de instalar y configurar Docker en las CPU faltantes de los integrantes del equipo.
 
-## Daily 04/5:
+## Daily 04/5 📝:
 * Se habló de ir armando el APK android.
 * Se actualiza la url de api en front.
 
-## Daily 07/5:
+## Daily 07/5 📝:
 * Se comienza con los test funcionales en la web.
 
-## Daily 09/5:
+## Daily 09/5 📝:
 * Se vieron los puntos faltantes.
 * Se subieron test de login y registro.
 
-## Daily 11/5:
+## Daily 11/5 📝:
 * Se arma el APK android.
 * Se suben los test restantes.
 
-## Daily 13/5:
+## Daily 13/5 📝:
 * Se agregan los siguientes diagramas a la wiki: Diagrama Caso de Uso, Diagrama de Clases, Diagrama Entidad Relación, Diagrama ER y Script de la BBDD
 
 ## Review
@@ -90,30 +90,30 @@ Requerimientos del Sprint 2: Durante este sprint, el enfoque principal se centr�
 * Realizar al menos tres casos de Testing para la aplicación Web y otros 3 para la App Móvil.
 * Especificar en la sección de la Wiki, en algún punto la seguridad aplicada tanto en la aplicación Web como en la App Móvil.
 
-## Daily 19/5:
+## Daily 19/5 📝:
 * El equipo se reúne para ver los requerimientos planteados para este Sprint.
 * Se asignaron las tareas a los integrantes del equipo.
 
-## Daily 22/5:
+## Daily 22/5 📝:
 * Se solucionaron problemas para levantar la app local.
 * Se comenzó con la redacción de los casos de prueba funcionales para App Móvil con Appium.
 * Se acordó el diseño del botón que redirige a la versión web.
 
-## Daily 28/05:
+## Daily 28/05 📝:
 * Se integraron los primeros test funcionales con Appium en la App Móvil.
 * Se avanzó con la documentación de seguridad para ambas versiones (Web y Móvil).
 
-## Daily 30/05:
+## Daily 30/05 📝:
 * Se revisaron las funcionalidades terminadas en la app móvil.
 * Se verificó la navegabilidad completa entre Activities.
 * Se termina de redactar el plan de seguridad.
 
-## Daily 01/06:
+## Daily 01/06 📝:
 * Se implementó SandBox Mercado Pago en la Web.
 * Se subieron a la Wiki los casos de testing desarrollados.
 * Se termina con la documentación del proyecto.
 
-## Daily 02/06:
+## Daily 02/06 📝:
 * Se realizo actualizaciones en las ordenes de compras (Historial de compras)
 * Se realizo actualizaciones en las activitys
 
