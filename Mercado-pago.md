@@ -68,7 +68,7 @@ Esta aplicación integra Mercado Pago Checkout Pro para procesar pagos de manera
 
 ## Recursos útiles
 
-- [Documentación oficial Mercado Pago Checkout Pro](https://www.mercadopago.com.ar/developers/es/docs/checkout-pro/introduction)
+- [Documentación oficial Mercado Pago Checkout Pro](https://www.mercadopago.com.ar/developers/es/docs/checkout-pro/overview)
 - [Tarjetas de prueba Mercado Pago](https://www.mercadopago.com.ar/developers/es/docs/checkout-api/integration-test/test-cards)
 
 ---
