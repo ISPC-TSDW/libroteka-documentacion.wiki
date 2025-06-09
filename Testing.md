@@ -16,7 +16,7 @@ Con el objetivo de garantizar una experiencia fluida y libre de errores para los
 | **Título**         | Verificar que el usuario puede iniciar sesión correctamente                 |
 | **Precondiciones** | El usuario debe estar registrado en el sistema                              |
 | **Pasos**          | 1. Navegar a la página de login<br>2. Ingresar email y contraseña válidos<br>3. Hacer clic en "ACCEDER"     |
-| **Datos de entrada** | `email: admin1@admin.com`<br>`contraseña: Superusuario12!`               |
+| **Datos de entrada** | `email: romi@comun.com`<br>`contraseña: Usuariolibroteka12!`               |
 | **Resultado esperado** | El sistema redirige al usuario al dashboard con sesión iniciada         |
 | **Resultado real** | ✅ Como se esperaba (última ejecución: 07/05/2025)                         |
 | **Automatizado**   | Sí (Selenium)                                                               |
@@ -26,23 +26,23 @@ Con el objetivo de garantizar una experiencia fluida y libre de errores para los
 ### 🖼️ Evidencias
 
 
-https://github.com/user-attachments/assets/3e17bd94-21c7-419f-9007-3040eb815be8
+https://github.com/user-attachments/assets/b8fb4f85-5b76-436d-8390-ed6dcc87f711
 
 
 ---
 
 
-## ❌ Test Case: Registro de Usuario Fallido
+## ✅ Test Case: Registro de Usuario
 
 | Campo              | Descripción                                                                 |
 |--------------------|------------------------------------------------------------------------------|
 | **ID**             | TC-FRONT-002                                                                |
-| **Módulo**         | Registro de Usuario Fallido                                                 |
+| **Módulo**         | Registro de Usuario                                                         |
 | **Título**         | Verificar que un nuevo usuario puede registrarse correctamente              |
-| **Precondiciones** | No estar logueado. No usar un correo ya registrado                          |
+| **Precondiciones** | No estar registrado.                          |
 | **Pasos**          | 1. Navegar a la página de registro<br>2. Completar el formulario con datos válidos<br>3. Hacer clic en "Registrarse"     |
 | **Datos de entrada** | `nombre: Ana`, `apellido: Torres`, `email: ana@gmail.com`, `contraseña: Anatorres26!`               |
-| **Resultado esperado** | Mensaje de error para que el usuario revise los datos ingresados.        |
+| **Resultado esperado** | El sistema registra un usuario exitosamente.                            |
 | **Resultado real** | ✅ Como se esperaba (última ejecución: 07/05/2025)                          |
 | **Automatizado**   | Sí (Selenium)                                                               |
 | **Notas**          | -                                                                           |
@@ -101,7 +101,10 @@ https://github.com/user-attachments/assets/57ced92d-3e86-4525-b82f-563e032d9876
 ### 🖼️ Evidencias
 
 
-https://github.com/user-attachments/assets/f6956982-d8ae-43be-bba7-747e803c1be0
+https://github.com/user-attachments/assets/6dfaf6c1-8103-488f-8bc3-b8049abf6dd6
+
+
+---
 
 
 ### Plantilla Test
